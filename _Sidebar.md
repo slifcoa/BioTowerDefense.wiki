@@ -1,6 +1,6 @@
-### Home
+**Home**
 * [BioTowerDefense Wiki Home](https://github.com/slifcoa/BioTowerDefense/wiki)
-### Deliverables
+**Deliverables**
 * [Prospectus](https://github.com/slifcoa/BioTowerDefense/wiki/Prospectus)
-### Journals
+**Journals**
 * [Sean's Journal](https://github.com/slifcoa/BioTowerDefense/wiki/Sean's-Journal)
