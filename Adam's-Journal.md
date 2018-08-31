@@ -1,4 +1,4 @@
-Adam's Development Log
+# Adam's Development Log
 
 08/28/18 (0.5 hours):
 Researched Best platform to design our game in.
