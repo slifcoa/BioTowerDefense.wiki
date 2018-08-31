@@ -7,3 +7,4 @@
 **Journals**
 * [Sean's Journal](https://github.com/slifcoa/BioTowerDefense/wiki/Sean's-Journal)
 * [Adam's Journal](https://github.com/slifcoa/BioTowerDefense/wiki/Adam's-Journal)
+* [Gary's Journal](https://github.com/slifcoa/BioTowerDefense/wiki/Gary's-Journal)
