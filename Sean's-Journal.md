@@ -9,4 +9,4 @@ Prospectus created and outlined, wiki sidebar formatted
 Journal created
 
 
-## Total time: 0.5 hours
+## Total time: 1.5 hours
