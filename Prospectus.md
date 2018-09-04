@@ -5,14 +5,14 @@
 **Adam:**
 
 **Gary:**
-
+Gary is a computer science major and a mathematics minor. He is a passionate software/game developer hobbyist, aspiring to become a professional. Having done an internship at Sparrow Health System involving scripting for infrastructure purposes, Gary has gained good experience in working on a professional team. Working at a Health System and having to create solutions for other employees, as well as having an extensive background in indie/hobby game development, gave him a frame of mind that focuses on creating a quality user experience. Gary's game development includes the use of engines such as GM: Studio and Unity, and involves languages including Java, Python, C#, C, and GML. For his professional scripting, he used PowerShell Script and VisualBasic.
 **Sean:**  
 Sean is a computer science major. His passion for software development thus far has been primarily focused on video game design and development, specifically 2D games that incorporate a physics engine and enemy AI. He has written games using tools like the Unity development platform, written in C#, the LibGDX development framework alongside the Box2D physics engine, using Java, and the Pygame and Pymunk modules accessible with Python. Through utilizing these physics engines and Model-View-Controller management patterns, he has become most proficient in back-end logic. Through his coursework, he has also become proficient in C and C++ with familiarity in Go and Scheme. He has experience designing and implementing a database with SQL, lexical analysis with Flex/Bison, and implementing various types of server/client networking solutions primarily in C.
 ### Anticipation of Growth Areas (10)
 **Adam:**
 
 **Gary:**
-
+I'm always looking for ways to improve the way I set up frameworks, systems, modules, etc. when it comes to software development. Even though I work to be as efficient and optimized as I can be, I hope to learn new ways to organize and outline the development of a project, and how to have systems work together in an efficient way. One of these systems involves UI/menu systems. I've found that there are many ways to do this, both from scratch and using easy-to-use existing systems. I'm curious to find out how they are set up compared to how I have done them in the past. I have never made a "full" Tower Defense game, and I find those to be very UI intensive, so I am excited to tackle this design challenge, as well as the others, and learn more from it.
 **Sean:**  
 Sean has primarily focused on the strength of mechanics in his games and thus has less experience creating rich and detailed art and music/SFX. Given the biological theme of this tower defense game, graphic and audio art will likely be an essential component that will provide the opportunity to grow new skills and learn new technology in this area. He has never built a game made to be a phone application, and looks forward to learning what differences this makes in the back-end as well as what the process is to export a game from the development environment to the app store. Likewise, Sean has never created a tower defense game and will face new challenges in designing continually balanced and compelling gameplay.
 
