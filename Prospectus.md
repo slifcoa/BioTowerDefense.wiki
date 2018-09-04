@@ -26,3 +26,4 @@ Sean has primarily focused on the strength of mechanics in his games and thus ha
 * GIMP (GNU Image Manipulation Program)
 
 # Ethical considerations (15)
+_NONE_ - We will not let morals get in our way.
