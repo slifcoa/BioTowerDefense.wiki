@@ -6,8 +6,10 @@
 
 **Gary:**
 Gary is a computer science major and a mathematics minor. He is a passionate software/game developer hobbyist, aspiring to become a professional. Having done an internship at Sparrow Health System involving scripting for infrastructure purposes, Gary has gained good experience in working on a professional team. Working at a Health System and having to create solutions for other employees, as well as having an extensive background in indie/hobby game development, gave him a frame of mind that focuses on creating a quality user experience. Gary's game development includes the use of engines such as GM: Studio and Unity, and involves languages including Java, Python, C#, C, and GML. For his professional scripting, he used PowerShell Script and VisualBasic.
+
 **Sean:**  
 Sean is a computer science major. His passion for software development thus far has been primarily focused on video game design and development, specifically 2D games that incorporate a physics engine and enemy AI. He has written games using tools like the Unity development platform, written in C#, the LibGDX development framework alongside the Box2D physics engine, using Java, and the Pygame and Pymunk modules accessible with Python. Through utilizing these physics engines and Model-View-Controller management patterns, he has become most proficient in back-end logic. Through his coursework, he has also become proficient in C and C++ with familiarity in Go and Scheme. He has experience designing and implementing a database with SQL, lexical analysis with Flex/Bison, and implementing various types of server/client networking solutions primarily in C.
+
 ### Anticipation of Growth Areas (10)
 **Adam:**
 
