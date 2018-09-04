@@ -26,6 +26,12 @@ Sean has primarily focused on the strength of mechanics in his games and thus ha
 We are tasked with designing a Tower Defense game that revolves around Microbiology. The attacking enemies will be viruses and the defending enemies will be medicines. The levels will get tougher as the game progresses. The user will have the ability to upgrade its defending towers by using some form of in-game currency. Attacking Viruses will be more prone to certain medicines and therefore the user will be tasked with strategically purchasing the rights towers necessary to advance through the levels. Every now and then, an attacking virus will become resistant to certain medicines for a random set of levels, demonstrating antibiotic resistance. 
 
 ### Description of intended features/backlog (15)
+1. The player accumulates currency from each defeated invader.
+2. The player progresses through increasingly more difficult and complicated levels.
+3. The player can purchase from a diverse arsenal of weapons (medicine) that are restricted by level progression and funds.
+4. Invaders have a random chance of developing resistance to certain weapons.
+5. The game has art that translates the microbiological setting.
+6. The game is playable as a phone application (Android). 
 
 ### Anticipated Platform / Tooling (15)
 * Unity development platform
