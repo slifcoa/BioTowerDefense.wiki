@@ -23,6 +23,7 @@ Sean has primarily focused on the strength of mechanics in his games and thus ha
 
 # Project Description
 ### Background
+We are tasked with designing a Tower Defense game that revolves around Microbiology. The attacking enemies will be viruses and the defending enemies will be medicines. The levels will get tougher as the game progresses. The user will have the ability to upgrade its defending towers by using some form of in-game currency. Attacking Viruses will be more prone to certain medicines and therefore the user will be tasked with strategically purchasing the rights towers necessary to advance through the levels. Every now and then, an attacking virus will become resistant to certain medicines for a random set of levels, demonstrating antibiotic resistance. 
 
 ### Description of intended features/backlog (15)
 
