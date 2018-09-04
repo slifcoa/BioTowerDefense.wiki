@@ -28,5 +28,25 @@ Sean has primarily focused on the strength of mechanics in his games and thus ha
 * Unity development platform
 * GIMP (GNU Image Manipulation Program)
 
-# Ethical considerations (15)
-_NONE_ - We will not let morals get in our way.
+# Relevant Ethical Considerations  
+As per [IEEE/CS-ACM Software Engineering Code of Ethics](https://www.computer.org/web/education/code-of-ethics)  
+  
+**Public**  
+* **1.01.** Accept full responsibility for their own work  
+
+**Product**  
+* **3.07.** Strive to fully understand the specifications for software on which they work.  
+
+* **3.09.** Ensure realistic quantitative estimates of cost, scheduling, personnel, quality and outcomes on any project on which they work or propose to work and provide an uncertainty assessment of these estimates.  
+
+* **3.10.** Ensure adequate testing, debugging, and review of software and related documents on which they work.  
+
+**Colleagues**  
+* **7.04.** Review the work of others in an objective, candid, and properly-documented way.
+
+* **7.05.** Give a fair hearing to the opinions, concerns, or complaints of a colleague.  
+
+**Self**  
+* **8.02.** Improve their ability to create safe, reliable, and useful quality software at reasonable cost and within a reasonable time.  
+
+* **8.04.** Improve their understanding of the software and related documents on which they work and of the environment in which they will be used.  
