@@ -9,4 +9,10 @@ Worked through a basic Tower Defense Game tutorial in Unity, then figured out ho
 ### 08/31/18 (0.1 hours):
 Journal created.
 
-## Total time: 4.1 hours
+### 09/04/18 (1.5 hours):
+Worked on the Prospectus and prepared questions for our meeting with Professor Morgan.
+
+### 09/05/18 (1.5 hours):
+Met with Professor Morgan and set up my Unity IDE with Github. 
+
+## Total time: 7.1 hours
