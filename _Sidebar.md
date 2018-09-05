@@ -3,7 +3,7 @@
 
 **Deliverables**
 * [Prospectus](https://github.com/slifcoa/BioTowerDefense/wiki/Prospectus)
-* [Feasibility Study] (https://github.com/slifcoa/BioTowerDefense/wiki/Feasibility-Study)
+* [Feasibility_Study] (https://github.com/slifcoa/BioTowerDefense/wiki/Feasibility-Study)
 
 **Journals**
 * [Sean's Journal](https://github.com/slifcoa/BioTowerDefense/wiki/Sean's-Journal)
