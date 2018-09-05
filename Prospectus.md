@@ -34,6 +34,7 @@ We are tasked with designing a tower defense game that takes place in the human 
 ### Anticipated Platform / Tooling
 * Unity development platform using C#
 * GIMP (GNU Image Manipulation Program)
+* Xcode and Android Studio (For Mobile Emulator Support)
 
 # Relevant Ethical Considerations  
 As per [IEEE/CS-ACM Software Engineering Code of Ethics](https://www.computer.org/web/education/code-of-ethics)  
