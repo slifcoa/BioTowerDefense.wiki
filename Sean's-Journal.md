@@ -1,6 +1,10 @@
 # Sean's Development Log
 
 ***
+### 09/04/18 (4 hours):
+Completed prospectus, including the relevant ethics and backlog. 
+Composed project sponsor meeting questions. 
+Various project research. 
 ### 09/03/18 (1 hour):
 Read up on forking, branching, and merge conflicts. Installed Unity.
 Did you know that Windows users can get Bash commands in Windows Powershell? Handy!
@@ -12,4 +16,4 @@ Prospectus created and outlined, wiki sidebar formatted
 Journal created
 
 
-## Total time: 2.5 hours
+## Total time: 6.5 hours
