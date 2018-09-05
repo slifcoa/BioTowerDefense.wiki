@@ -1,5 +1,3 @@
-[EXAMPLE PROSPECTUS](https://drive.google.com/open?id=0B6YIADNjhPsxYk10ZEdaRnhtNGs)
-
 # Team Description
 ### Summary of Technical Strengths
 **Adam:**  
@@ -27,9 +25,9 @@ We are tasked with designing a tower defense game that takes place in the human 
 
 ### Description of Intended Features / Backlog 
 1. The player accumulates currency from each defeated invader.
-2. The player progresses through increasingly more difficult and complicated levels.
+2. The player progresses through increasingly more difficult and complicated levels in the brain, heart, and liver.
 3. The player can purchase from a diverse arsenal of weapons (medicine) that are restricted by level progression and funds.
-4. Invaders have a random chance of developing resistance to certain weapons.
+4. Bacterial invaders have a random chance of developing resistance to certain weapons.
 5. The game has art that translates the microbiological setting.
 6. The game is playable as a phone application (Android). 
 
