@@ -4,7 +4,7 @@ Team Unknown is looking to build a Tower Defense styled game that applies the th
 
 ## Languages
 
-Since we're building the game in Unity, all scripting will be written in C#.
+The game will be built using the Unity engine. All user scripts will be written in C# using the Visual Studio IDE, since Unity doesn't have built-in C# support. All graphics and sounds created will be developed in Unity.
 
 ## Frameworks, Libraries, APIs
 
