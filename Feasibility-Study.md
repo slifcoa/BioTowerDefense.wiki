@@ -4,6 +4,8 @@ Team Unknown is looking to build a Tower Defense styled game that applies the th
 
 ## Languages
 
+Since we're building the game in Unity, all scripting will be written in C#.
+
 ## Frameworks, Libraries, APIs
 
 ## Code Repository Organization
