@@ -18,4 +18,7 @@ Met with Professor Morgan and set up my Unity IDE with Github.
 ### 09/05/18 (2.0 hours):
 Team discussion about the feasibility study, Unity questions, and game detail ideas. 
 
-## Total time: 9.1 hours
+### 09/06/18 (0.3 hours):
+Filled out some info in the Feasibility Study.
+
+## Total time: 9.4 hours
