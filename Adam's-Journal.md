@@ -15,4 +15,7 @@ Worked on the Prospectus and prepared questions for our meeting with Professor M
 ### 09/05/18 (1.5 hours):
 Met with Professor Morgan and set up my Unity IDE with Github. 
 
-## Total time: 7.1 hours
+### 09/05/18 (2.0 hours):
+Team discussion about the feasibility study, Unity questions, and game detail ideas. 
+
+## Total time: 9.1 hours
