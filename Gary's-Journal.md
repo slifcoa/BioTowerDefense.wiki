@@ -18,4 +18,4 @@ Got a really rough project going, learning how Unity works along the way. Consis
 ### 09/10/18 (1.0 hours):
 Continued with demo and got towers to kill enemies via hitscan.
 
-## Total time: 8.1 hours
+## Total time: 9.1 hours
