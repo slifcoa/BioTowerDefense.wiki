@@ -15,4 +15,7 @@ Team discussion about the feasibility study, Unity questions, and game detail id
 ### 09/09/18 (3.0 hours):
 Got a really rough project going, learning how Unity works along the way. Consists of a main menu that loads into a game with moving entities and towers that detect within range.
 
+### 09/10/18 (1.0 hours):
+Continued with demo and got towers to kill enemies via hitscan.
+
 ## Total time: 8.1 hours
