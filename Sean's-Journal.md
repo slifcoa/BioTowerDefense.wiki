@@ -1,6 +1,8 @@
 # Sean's Development Log
 
 ***
+### 09/11/18 (2 hours):
+Reformatted feasibility wiki page w/ light content outlines. More Unity familiarization.
 ### 09/04/18 (4 hours):
 Completed prospectus, including the relevant ethics and backlog. 
 Composed project sponsor meeting questions. 
@@ -16,4 +18,4 @@ Prospectus created and outlined, wiki sidebar formatted
 Journal created
 
 
-## Total time: 6.5 hours
+## Total time: 8.5 hours
