@@ -25,7 +25,8 @@ within audio editing software
 Deployment - Unity provides project export through Gradle based build automation.
 
 ## Non-Trivial Requirements - User experience / interface considerations (5)
-List requirements and their possible solutions
+List requirements and their possible solutions  
+Working on this now - Sean
 
 ### Wireframes
 
