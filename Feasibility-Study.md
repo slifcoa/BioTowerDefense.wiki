@@ -40,7 +40,7 @@ Mention limitations of automated testing given the hidden functionality and depe
 
 # Team Considerations
 ## Division of Labor - Division of labor / work environment identified (10)
-Who is doign what and why: Capability? Interest?
+Who is doing what and why: Capability? Interest?
 
 ## Work Policies
 
