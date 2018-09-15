@@ -19,28 +19,43 @@ End result: Phone appliaction available on Google Play store that runs/stores ga
 
 ## Development - Evidence that required software has been installed, prototypes built, etc. (15), deployment considerations (5)
 
-All development will take place locally on each team member's personal computers, exclusively using Unity and its integration with Visual Studio. 
-within GIMP/other image editors
-within audio editing software
+All development will take place locally on each team member's personal computers, exclusively using Unity and its integration with Visual Studio. GNU Image Manipulation Program (GIMP) will be used to draw game sprites and backgrounds.   
+[image here - I have it, where do I put it so that we can link to it?]
+
+Audio resources may be used such as [freesound.org](https://freesound.org/browse/tags/sound-effects/), while some sounds and especially music may be generated in Fruity Loops Digital Audio Workstation.
+
 Deployment - Unity provides project export through Gradle based build automation.
 
 ## Non-Trivial Requirements - User experience / interface considerations (5)
-List requirements and their possible solutions  
-Working on this now - Sean
+**Simulates Real Science**  
+Invaders and their treatments are those that exist in real life, and mirror their actual relationships as far as which treatments work upon which bacteria and to what extent. Implementation should be relatively straightforward, hard coding each actor's attributes and checking them when calculating damage done to a bacterium. The information used to determine these relationships has been generously laid bare by Dr. Morgan of the GVSU Biology Department.
+
+**Antibiotic Reistance**  
+Bacterial invaders have a random chance of developing resistance to certain weapons.
+This requirement will likely be honed over multiple iterations and significant play testing. In essense, this mechanic is meant to simulate the dynamic reality of bacterial resistance in the clinical setting while making gameplay more dynamic through an element of randomness. Once a bacterium becomes resistant to an antiobiotic drug, the drug will then be useless against that type of bacterium. Resistance probability increases for an antiobiotic the more that antibiotic is used, to a greater extent for weaker antibiotics. This will prompt the player to be conscientious of how reliant they are upon a single treatment to decrease the frequency of bacterial resistance. 
+
+While the mechanic of this feature should include a relatively simple procedure of checking enemy spawns against global resistance probability variables, it may prove the most challenging to balance. Factors to consider include keeping it grounded in reality while providing an interesting and challenging game play experience, while not overwhelming or confusing the player on top of existing mechanics. To help achieve this, as a general rule, the less frequently mutations occur, the more difficult they should be to combat.
+
+**Art**  
+The game has art that translates the microbiological setting.
+While not an imperative requirement, visual art will be fundamental in creating a cohseive and polished game. Ideally, we choose an art style that is within our artistic capabilities, does not require an inordinate amount of time, and clearly translates the game setting. This likely means a somewhat cartoonish depiction to which lo-fi, 8 bit sound effects/music will complement.
 
 ### Wireframes
 
 ## Test Plan - Test Plan (10)
 
 Play testing is most immediate and frequent feedback for both verification and validation
-Less frequently, Android Studio to simulate phone environment
-Full export to a mobile device.
-Unit testing where applicable
+Less frequently, Android Studio to simulate phone environment  
+Full export to a mobile device.  
+Unit testing where applicable  
 Mention limitations of automated testing given the hidden functionality and dependency upon Unity.
 
 # Team Considerations
 ## Division of Labor - Division of labor / work environment identified (10)
-Who is doing what and why: Capability? Interest?
+Who is doing what and why: Capability? Interest?  
+**Sean**  
+**Adam**  
+**Gary**  
 
 ## Work Policies
 
