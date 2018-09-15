@@ -1,6 +1,6 @@
 ## Overview
 
-Team Unknown is looking to build a Tower Defense styled game that applies the theme of Microbiology. The game will be designed to be deployed as a mobile application for Android and possibly for IOS. The invading enemies will be specific forms of bacteria and viruses, while the defending towers will be the antibiotics/medicine used to attack them. These towers will be preventing the invaders from infecting our vital organs, like the heart, liver, and brain. The game will uphold an educational value, as we will reflect the real world medical solutions used to treat these bacterial and viral infections. 
+Our team is tasked with building a Tower Defense styled game that applies the theme of Microbiology. The game will be designed to be deployed as a mobile application for Android and possibly for IOS. The invading enemies will be specific forms of bacteria, while the defending towers will be the antibiotics/medicine used to attack them. These towers will be preventing the invaders from infecting our vital organs, like the heart, liver, and brain. The game will uphold an educational value, as we will reflect the real world medical solutions used to treat these bacterial and viral infections. 
 
 # Technical Considerations
 ## Languages / Frameworks - Discussion of languages / frameworks / APIs used (5)
@@ -19,8 +19,12 @@ End result: Phone appliaction available on Google Play store that runs/stores ga
 
 ## Development - Evidence that required software has been installed, prototypes built, etc. (15), deployment considerations (5)
 
-All development will take place locally on each team member's personal computers, exclusively using Unity and its integration with Visual Studio. GNU Image Manipulation Program (GIMP) will be used to draw game sprites and backgrounds.   
-[image here - I have it, where do I put it so that we can link to it?]
+All development will take place locally on each team member's personal computers, exclusively using Unity and its integration with Visual Studio.  
+
+GNU Image Manipulation Program (GIMP) will be used to draw game sprites and backgrounds.   
+![GIMP Example](https://user-images.githubusercontent.com/22190742/45591068-6a14cd00-b915-11e8-969b-a847392f349b.PNG)  
+_Figure 1.  A rough sketch in GIMP_
+
 
 Audio resources may be used such as [freesound.org](https://freesound.org/browse/tags/sound-effects/), while some sounds and especially music may be generated in Fruity Loops Digital Audio Workstation.
 
