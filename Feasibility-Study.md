@@ -20,10 +20,12 @@ End result: Phone appliaction available on Google Play store that runs/stores ga
 ## Development - Evidence that required software has been installed, prototypes built, etc. (15), deployment considerations (5)
 
 All development will take place locally on each team member's personal computers, exclusively using Unity and its integration with Visual Studio.  
+![editor](https://user-images.githubusercontent.com/22190742/45591370-d516d180-b91e-11e8-9b6d-e77b13bf9a42.PNG)  
+_Figure 1.  A Functional tech demo in the Unity editor. GitHub integration is shown on the right panel._
 
 GNU Image Manipulation Program (GIMP) will be used to draw game sprites and backgrounds.   
 ![GIMP Example](https://user-images.githubusercontent.com/22190742/45591068-6a14cd00-b915-11e8-969b-a847392f349b.PNG)  
-_Figure 1.  A rough sketch in GIMP_
+_Figure 2.  A rough sketch in GIMP._
 
 
 Audio resources may be used such as [freesound.org](https://freesound.org/browse/tags/sound-effects/), while some sounds and especially music may be generated in Fruity Loops Digital Audio Workstation.
