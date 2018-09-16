@@ -1,16 +1,9 @@
 # Adam's Development Log
 
-### 08/28/18 (0.5 hours):
-Researched Best platform to design our game in.
+## Total time: 9.4 hours
 
-### 08/29/18 (3.5 hours):
-Worked through a basic Tower Defense Game tutorial in Unity, then figured out how to export it as an Android mobile app.
-
-### 08/31/18 (0.1 hours):
-Journal created.
-
-### 09/04/18 (1.5 hours):
-Worked on the Prospectus and prepared questions for our meeting with Professor Morgan.
+### 09/06/18 (0.3 hours):
+Filled out some info in the Feasibility Study.
 
 ### 09/05/18 (1.5 hours):
 Met with Professor Morgan and set up my Unity IDE with Github. 
@@ -18,7 +11,15 @@ Met with Professor Morgan and set up my Unity IDE with Github.
 ### 09/05/18 (2.0 hours):
 Team discussion about the feasibility study, Unity questions, and game detail ideas. 
 
-### 09/06/18 (0.3 hours):
-Filled out some info in the Feasibility Study.
+### 09/04/18 (1.5 hours):
+Worked on the Prospectus and prepared questions for our meeting with Professor Morgan.
 
-## Total time: 9.4 hours
+### 08/31/18 (0.1 hours):
+Journal created.
+
+### 08/29/18 (3.5 hours):
+Worked through a basic Tower Defense Game tutorial in Unity, then figured out how to export it as an Android mobile app.
+
+### 08/28/18 (0.5 hours):
+Researched Best platform to design our game in.
+
