@@ -7,14 +7,18 @@ Our team is tasked with building a Tower Defense styled game that applies the th
 
 The game will be built using the Unity game development engine. All scripts will be written in C# using the Visual Studio IDE, which is Unity's default text editor. 
 
-## Code Repository Organization
+## Code Repository Organization  
+The following image shows the repository's directory structure. Additional subfolders will be added as needed. Unity specific directories such as Packages and Project Settings are not included here.  
+![Repo Tree](https://user-images.githubusercontent.com/22190742/45592608-3c914900-b940-11e8-9673-fa2a81592c9e.png)  
+_Figure 3.  Repository tree_  
+Prefabs and Scenes are Unity specific. Prefabs are essentially classes for game components - useful if more than one is needed. Scenes define different game windows, including start, pause, and game-over screens, as well as a screen for each game level.
 
 ## System Organization - Software architecture / organization (10), Rationale for selected approach (5)
 
 Talk about software architecture - Mention MVC: How Unity acts as the game engine and means of communication between model and view. 
-Rationale - initial learning curve that enables a higher quality product in less time: Less backend requirements such as the game engine and renderer. Fast and easy to add features and test them.
+Rationale - initial learning curve that enables a higher quality product in less time: fewer backend requirements such as the game engine and renderer. Fast and easy to add features and test them.
 
-End result: Phone appliaction available on Google Play store that runs/stores game state data locally.
+End result: Phone application available on Google Play store that runs/stores game state data locally.
 
 
 ## Development - Evidence that required software has been installed, prototypes built, etc. (15), deployment considerations (5)
@@ -30,31 +34,32 @@ _Figure 2.  A rough sketch in GIMP._
 
 Audio resources may be used such as [freesound.org](https://freesound.org/browse/tags/sound-effects/), while some sounds and especially music may be generated in Fruity Loops Digital Audio Workstation.
 
-Deployment - Unity provides project export through Gradle based build automation.
+**Deployment**  
+Unity provides project export through Gradle based build automation. While the initial platform target will be Android phones, if time permits, IOS will also be included. Finally, we would include deployment to desktops.
 
 ## Non-Trivial Requirements - User experience / interface considerations (5)
 **Simulates Real Science**  
-Invaders and their treatments are those that exist in real life, and mirror their actual relationships as far as which treatments work upon which bacteria and to what extent. Implementation should be relatively straightforward, hard coding each actor's attributes and checking them when calculating damage done to a bacterium. The information used to determine these relationships has been generously laid bare by Dr. Morgan of the GVSU Biology Department.
+Invaders and their treatments are those that exist in real life, mirroring their actual relationships as far as which treatments work upon which bacteria and to what extent. Implementation should be relatively straightforward, hard-coding each actor's attributes and checking them when calculating damage done to a bacterium. The information used to determine these relationships has been generously laid bare by Dr. Morgan of the GVSU Biology Department.
 
-**Antibiotic Reistance**  
+**Antibiotic Resistance**  
 Bacterial invaders have a random chance of developing resistance to certain weapons.
-This requirement will likely be honed over multiple iterations and significant play testing. In essense, this mechanic is meant to simulate the dynamic reality of bacterial resistance in the clinical setting while making gameplay more dynamic through an element of randomness. Once a bacterium becomes resistant to an antiobiotic drug, the drug will then be useless against that type of bacterium. Resistance probability increases for an antiobiotic the more that antibiotic is used, to a greater extent for weaker antibiotics. This will prompt the player to be conscientious of how reliant they are upon a single treatment to decrease the frequency of bacterial resistance. 
+This requirement will likely be honed over multiple iterations and significant playtesting. In essence, this mechanic is meant to simulate the dynamic reality of bacterial resistance in the clinical setting while making gameplay more dynamic through an element of randomness. Once a bacterium becomes resistant to an antibiotic drug, the drug will then be useless against that type of bacterium. Resistance probability increases for an antibiotic the more that antibiotic is used, to a greater extent for weaker antibiotics. This will prompt the player to be conscientious of how reliant they are upon a single treatment to decrease the frequency of bacterial resistance. 
 
-While the mechanic of this feature should include a relatively simple procedure of checking enemy spawns against global resistance probability variables, it may prove the most challenging to balance. Factors to consider include keeping it grounded in reality while providing an interesting and challenging game play experience, while not overwhelming or confusing the player on top of existing mechanics. To help achieve this, as a general rule, the less frequently mutations occur, the more difficult they should be to combat.
+While the mechanic of this feature should include a relatively simple procedure of checking enemy spawns against global resistance probability variables, it may prove the most challenging to balance. Factors to consider include keeping it grounded in reality while providing an interesting and challenging gameplay experience, while not overwhelming or confusing the player on top of existing mechanics. To help achieve this, as a general rule, the less frequently mutations occur, the more difficult they should be to combat.
 
 **Art**  
 The game has art that translates the microbiological setting.
-While not an imperative requirement, visual art will be fundamental in creating a cohseive and polished game. Ideally, we choose an art style that is within our artistic capabilities, does not require an inordinate amount of time, and clearly translates the game setting. This likely means a somewhat cartoonish depiction to which lo-fi, 8 bit sound effects/music will complement.
+While not an imperative requirement, visual art will be fundamental in creating a cohesive and polished game. Ideally, we choose an art style that is within our artistic capabilities, does not require an inordinate amount of time, and clearly translates the game setting. This likely means a somewhat cartoonish depiction to which lo-fi, 8-bit sound effects/music will complement.
 
 ### Wireframes
 
-## Test Plan - Test Plan (10)
+## Test Plan  
 
-Play testing is most immediate and frequent feedback for both verification and validation
-Less frequently, Android Studio to simulate phone environment  
-Full export to a mobile device.  
-Unit testing where applicable  
-Mention limitations of automated testing given the hidden functionality and dependency upon Unity.
+The primary means of testing will be to run and play the game within the editor window. This provides feedback if the game does not run or if there is unexpected behavior, and is the only way to determine the state of balancing factors that affect the player's experience. More exhaustive playtesting will also be used, in which player inputs are used in unintended ways with the intention of breaking the game and exposing all bugs. Unity also includes a single frame advancer that allows greater scrutiny for debugging, as well as system resource metrics to monitor efficiency and see the effect of each new feature as it is added.
+
+Less frequently, the game will be exported to Android Studio to simulate gameplay within a phone environment. It will also repeatedly go through the full deployment process to a mobile device to assure integration and avoid any surprises once further into development.
+
+Unit tests will be used where applicable, though the dependency of the code on the Unity engine makes this impractical or impossible in many cases.
 
 # Team Considerations
 ## Division of Labor - Division of labor / work environment identified (10)
