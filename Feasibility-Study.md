@@ -48,7 +48,7 @@ This requirement will likely be honed over multiple iterations and significant p
 While the mechanic of this feature should include a relatively simple procedure of checking enemy spawns against global resistance probability variables, it may prove the most challenging to balance. Factors to consider include keeping it grounded in reality while providing an interesting and challenging gameplay experience, while not overwhelming or confusing the player on top of existing mechanics. To help achieve this, as a general rule, the less frequently mutations occur, the more difficult they should be to combat.
 
 **Professional-Level Quality**
-![](https://thumbs.gfycat.com/TheseIncomparableArmadillo-size_restricted.gif)
+![](https://thumbs.gfycat.com/PeriodicHandyIndianhare-size_restricted.gif)
 Small, but impactful details will be a cornerstone of the user experience with this game. Whether it is smooth scrolling menu transitions as depicted in the image above, or certain visual/audio queues in-game to enhance the experience (what some might refer to as 'gamefeel' or 'game juice').
 
 **Art**  
