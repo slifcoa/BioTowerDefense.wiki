@@ -62,8 +62,10 @@ Less frequently, the game will be exported to Android Studio to simulate gamepla
 Unit tests will be used where applicable, though the dependency of the code on the Unity engine makes this impractical or impossible in many cases.
 
 # Team Considerations
-## Division of Labor - Division of labor / work environment identified (10)
+## Division of Labor - Division of labor / work environment identified (10) -- Adam's Working ON
 Who is doing what and why: Capability? Interest?  
+
+For Game Development, it's hard to define three clear individual areas of development, and since deployment to iOS and Android is relatively easy through Unity, that will not be big enough of a task for one person. The most practical way to divide the labor will be by feature
 **Sean**  
 **Adam**  
 **Gary**  
