@@ -1,3 +1,5 @@
+![](https://gfycat.com/gifs/detail/TheseIncomparableArmadillo)
+
 ## Overview
 
 Our team is tasked with building a Tower Defense styled game that applies the theme of Microbiology. The game will be designed to be deployed as a mobile application for Android and possibly for IOS. The invading enemies will be specific forms of bacteria, while the defending towers will be the antibiotics/medicine used to attack them. These towers will be preventing the invaders from infecting our vital organs, like the heart, liver, and brain. The game will uphold an educational value, as we will reflect the real world medical solutions used to treat these bacterial and viral infections. 
@@ -46,9 +48,6 @@ Bacterial invaders have a random chance of developing resistance to certain weap
 This requirement will likely be honed over multiple iterations and significant playtesting. In essence, this mechanic is meant to simulate the dynamic reality of bacterial resistance in the clinical setting while making gameplay more dynamic through an element of randomness. Once a bacterium becomes resistant to an antibiotic drug, the drug will then be useless against that type of bacterium. Resistance probability increases for an antibiotic the more that antibiotic is used, to a greater extent for weaker antibiotics. This will prompt the player to be conscientious of how reliant they are upon a single treatment to decrease the frequency of bacterial resistance. 
 
 While the mechanic of this feature should include a relatively simple procedure of checking enemy spawns against global resistance probability variables, it may prove the most challenging to balance. Factors to consider include keeping it grounded in reality while providing an interesting and challenging gameplay experience, while not overwhelming or confusing the player on top of existing mechanics. To help achieve this, as a general rule, the less frequently mutations occur, the more difficult they should be to combat.
-
-**Test Category**
-![](https://gfycat.com/gifs/detail/TheseIncomparableArmadillo)
 
 **Art**  
 The game has art that translates the microbiological setting.
