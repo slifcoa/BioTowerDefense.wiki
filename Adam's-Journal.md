@@ -1,6 +1,6 @@
 # Adam's Development Log
 
-## Total time:11.9 hours
+## Total time: 11.9 hours
 
 ### 09/15/18 (2.5 hours):
 Added a path to game level and made the enemies follow the path using waypoints.
