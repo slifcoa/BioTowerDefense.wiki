@@ -68,7 +68,7 @@ Who is doing what and why: Capability? Interest?
 **Adam**  
 **Gary**  
 
-## Work Policies
+## Work Policies -- Adam's Working On
 
 # Deliverables of Milestones
 ### Sprint 1
