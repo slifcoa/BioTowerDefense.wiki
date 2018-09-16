@@ -48,7 +48,7 @@ This requirement will likely be honed over multiple iterations and significant p
 While the mechanic of this feature should include a relatively simple procedure of checking enemy spawns against global resistance probability variables, it may prove the most challenging to balance. Factors to consider include keeping it grounded in reality while providing an interesting and challenging gameplay experience, while not overwhelming or confusing the player on top of existing mechanics. To help achieve this, as a general rule, the less frequently mutations occur, the more difficult they should be to combat.
 
 **Test Category**
-![](<iframe src='https://gfycat.com/ifr/TheseIncomparableArmadillo' frameborder='0' scrolling='no' width='1920' height='1080' allowfullscreen></iframe>)
+![](https://gfycat.com/gifs/detail/TheseIncomparableArmadillo)
 
 **Art**  
 The game has art that translates the microbiological setting.
