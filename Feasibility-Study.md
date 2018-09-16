@@ -1,4 +1,4 @@
-![](https://gfycat.com/gifs/detail/TheseIncomparableArmadillo)
+![](https://thumbs.gfycat.com/TheseIncomparableArmadillo-size_restricted.gif)
 
 ## Overview
 
