@@ -32,7 +32,7 @@ GNU Image Manipulation Program (GIMP) will be used to draw game sprites and back
 _Figure 2.  A rough sketch in GIMP._
 
 
-Audio resources may be used such as [freesound.org](https://freesound.org/browse/tags/sound-effects/), while some sounds and especially music may be generated in Fruity Loops Digital Audio Workstation.
+Audio resources may be used such as [Chiptone](http://sfbgames.com/chiptone/?s=eNpjYGJ_wreMkdk14ZY2AxDUN4BIRneW3wzO9f_t_zOl7YUIyltCaJ8zEDpyBiofRqulQQ1hX2dsxDARyLD_DxGB0UQIMKDyYWbC7Kz_D4Ly_4F8ANbrMik.),[freesound.org](https://freesound.org/browse/tags/sound-effects/), while some sounds and especially music may be generated in Fruity Loops Digital Audio Workstation.
 
 **Deployment**  
 Unity provides project export through Gradle based build automation. While the initial platform target will be Android phones, if time permits, IOS will also be included. Finally, we would include deployment to desktops.
@@ -49,6 +49,7 @@ While the mechanic of this feature should include a relatively simple procedure 
 
 **Professional-Level Quality**
 ![](https://thumbs.gfycat.com/TheseIncomparableArmadillo-size_restricted.gif)
+Small, but impactful details will be a cornerstone of the user experience with this game. Whether it is smooth scrolling menu transitions as depicted in the image above, or certain visual/audio queues in-game to enhance the experience (what some might refer to as 'gamefeel' or 'game juice').
 
 **Art**  
 The game has art that translates the microbiological setting.
