@@ -12,15 +12,17 @@ The following image shows the repository's directory structure. Additional subfo
 _Figure 3.  Repository tree_  
 Prefabs and Scenes are Unity-specific. Prefabs are essentially classes for game components - useful if more than one is needed. Scenes define different game windows, including start, pause, and game-over screens, as well as a screen for each game level.
 
-## System Organization - Software architecture / organization (10), Rationale for selected approach (5)
+## System Organization - Software architecture/organization (10), Rationale for selected approach (5)
 
-Talk about software architecture - Mention MVC: How Unity acts as the game engine and means of communication between model and view. 
-Rationale - initial learning curve that enables a higher quality product in less time: fewer backend requirements such as the game engine and renderer. Fast and easy to add features and test them.
+While development in Unity presents an initial learning curve, it will ultimately allow us to spend more time crafting features and polishing the game. With respect to the Model-View-Controller design pattern, Unity provides the game engine upon which the model is run, and communicates the model to the view. Our scripts will primarily serve as the game model and will be organized with respect to game objects where possible. A single script will handle the detection and communication of player input to other objects.  
 
-End result: Phone application available on Google Play store that runs/stores game state data locally.
+With less back-end functionality to implement, we are then able to focus development on features that affect gameplay. Unity also streamlines user interface and level building, allowing the manual addition of buttons and graphics within a Scene preview window in the editor. This way, our code only has to deal with handling the action of a button, and not loading and rendering it.
 
+We will not need any external APIs for development outside of Unity's builtins, though external software will be used for asset creation. 
 
-## Development - Evidence that required software has been installed, prototypes built, etc. (15), deployment considerations (5)
+Ultimately, once the game has been installed on a user's phone, all game data will be stored locally and will not need to access a database. 
+
+## Development  
 
 All development will take place locally on each team member's personal computers, exclusively using Unity and its integration with Visual Studio.  
 ![editor](https://user-images.githubusercontent.com/22190742/45591370-d516d180-b91e-11e8-9b6d-e77b13bf9a42.PNG)  
