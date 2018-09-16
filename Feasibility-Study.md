@@ -68,18 +68,20 @@ Unit tests will be used where applicable, though the dependency of the code on t
 # Team Considerations
 ## Division of Labor  
 
-For Game Development, it's hard to define three clear individual areas of development, and since deployment to iOS and Android is relatively easy through Unity, that will not be big enough of a task for one person. The most practical way to divide the labor will be by feature, early on. As we get closer to finishing implementing features to the project, we may be able to dedicate one person to graphic design, another to audio design, and the last to debugging. 
+Since each team member's skills and interests overlap, the most practical way to initially divide the labor will be by feature, with little adherence to any overarching feature types. Once the game's core mechanics are established, we may be able to dedicate one person to graphic design, another to audio design, and the last to balancing the gameplay or refining features, though all will have a say in guiding the development of each.
 
 **Sean**  
+I am versed in designing and implementing gameplay mechanics in code, and will generally take up features such as the mutation mechanic or designing the code to calculate the damage done to a bacteria with respect to its relationship with the antibiotic.  
+
 **Adam**  
-I have basic knowledge in C# programming and game development. This is my first project using the Unity engine so the learning curve is steep, but already I have gained a moderate grasp of how to use it effectively. I'm interested in all areas of the development, especially with implementing game logic and designing the graphics of the game.
+I have basic knowledge of C# programming and game development. This is my first project using the Unity engine so the learning curve is steep, but already I have gained a moderate grasp of how to use it effectively. I'm interested in all areas of the development, especially with implementing game logic and designing the graphics of the game.
 
 **Gary**  
 I've spent a good amount of time playing a variety of games and developing a suite of game 'tech-demos' throughout my life, and I think the game design is something I want to tackle. I have a base understanding of Unity and C# at the moment, and once I can get into the swing of things I will be focusing mainly on the interactions between game objects (How towers fire, different varieties of items/attacks/etc.) and the smaller details that make a game 'feel' good.
 
 ## Work Policies
 
-For each new feature we work on, we will test it out in its own individual development branch. Then once we believe that branch is ready to be integrated, we will merge it with our master branch and perform any bug fixing that is necessary. After all the bugs have been fixed we will merge it to our production branch that will be demoed at our Sprint presentations. 
+Each sprint will have its own sub-branch that acts as the master for that sprint. Each new feature will be branched from the sprint branch for development and testing. Once we believe that feature is ready to be integrated, we will merge it with the relevant sprint branch and perform any bug fixing that is necessary. At the end of each sprint, when all bugs have been fixed, we will merge the sprint branch to the master branch. The master will thus serve as a functional version for demos and should we need to fall back for an unforeseen reason.
 
 # Deliverables of Milestones
 ### Sprint 1
