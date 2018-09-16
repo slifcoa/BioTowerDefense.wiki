@@ -5,7 +5,7 @@ Our team is tasked with building a Tower Defense styled game that applies the th
 # Technical Considerations
 ## Languages / Frameworks - Discussion of languages / frameworks / APIs used (5)
 
-The game will be built using the Unity game development engine. All scripts will be written in C# using the Visual Studio IDE or Notepad++, whichever editor the developer prefers to use. The game will be developed using the 2D template on Unity.  
+The game will be built using the Unity game development engine. All scripts will be written in C# using the Visual Studio IDE or Notepad++, whichever editor the developer prefers to use. The game will be developed using the 2D template on Unity. 
 
 ## Code Repository Organization  
 The following image shows the repository's directory structure. Additional subfolders will be added as needed. Unity specific directories such as Packages and Project Settings are not included here.  
