@@ -68,7 +68,7 @@ Who is doing what and why: Capability? Interest?
 **Adam**  
 **Gary**  
 
-## Work Policies -- Adam's Working On
+## Work Policies
 
 For each new feature we work on, we will test it out in its own individual development branch. Then once we believe that branch is ready to be integrated, we will merge it with our master branch and perform any bug fixing that is necessary. After all the bugs have been fixed we will merge it to our production branch that will be demoed at our Sprint presentations. 
 
