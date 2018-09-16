@@ -70,6 +70,7 @@ For Game Development, it's hard to define three clear individual areas of develo
 **Sean**  
 **Adam**  
 I have basic knowledge in C# programming and game development. This is my first project using the Unity engine so the learning curve is steep, but already I have gained a moderate grasp of how to use it effectively. I'm interested in all areas of the development, especially with implementing game logic and designing the graphics of the game.
+
 **Gary**  
 
 ## Work Policies
