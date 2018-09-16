@@ -3,15 +3,14 @@
 Our team is tasked with building a Tower Defense styled game that applies the theme of Microbiology. The game will be designed to be deployed as a mobile application for Android and possibly for IOS. The invading enemies will be specific forms of bacteria, while the defending towers will be the antibiotics/medicine used to attack them. These towers will be preventing the invaders from infecting our vital organs, like the heart, liver, and brain. The game will uphold an educational value, as we will reflect the real world medical solutions used to treat these bacterial and viral infections. 
 
 # Technical Considerations
-## Languages / Frameworks - Discussion of languages / frameworks / APIs used (5)
-
+## Languages / Frameworks  
 The game will be built using the Unity game development engine. All scripts will be written in C# using the Visual Studio IDE or Notepad++, whichever editor the developer prefers to use. The game will be developed using the 2D template on Unity. We will also potentially use the GameCenter and Google Play Game Services API's to implement online rankings.
 
 ## Code Repository Organization  
 The following image shows the repository's directory structure. Additional subfolders will be added as needed. Unity specific directories such as Packages and Project Settings are not included here.  
 ![Repo Tree](https://user-images.githubusercontent.com/22190742/45592608-3c914900-b940-11e8-9673-fa2a81592c9e.png)  
 _Figure 3.  Repository tree_  
-Prefabs and Scenes are Unity specific. Prefabs are essentially classes for game components - useful if more than one is needed. Scenes define different game windows, including start, pause, and game-over screens, as well as a screen for each game level.
+Prefabs and Scenes are Unity-specific. Prefabs are essentially classes for game components - useful if more than one is needed. Scenes define different game windows, including start, pause, and game-over screens, as well as a screen for each game level.
 
 ## System Organization - Software architecture / organization (10), Rationale for selected approach (5)
 
@@ -32,12 +31,12 @@ GNU Image Manipulation Program (GIMP) will be used to draw game sprites and back
 _Figure 2.  A rough sketch in GIMP._
 
 
-Audio resources may be used such as [Chiptone](http://sfbgames.com/chiptone/?s=eNpjYGJ_wreMkdk14ZY2AxDUN4BIRneW3wzO9f_t_zOl7YUIyltCaJ8zEDpyBiofRqulQQ1hX2dsxDARyLD_DxGB0UQIMKDyYWbC7Kz_D4Ly_4F8ANbrMik.),[freesound.org](https://freesound.org/browse/tags/sound-effects/), while some sounds and especially music may be generated in Fruity Loops Digital Audio Workstation.
+Audio resources may be used such as [Chiptone](http://sfbgames.com/chiptone/?s=eNpjYGJ_wreMkdk14ZY2AxDUN4BIRneW3wzO9f_t_zOl7YUIyltCaJ8zEDpyBiofRqulQQ1hX2dsxDARyLD_DxGB0UQIMKDyYWbC7Kz_D4Ly_4F8ANbrMik.), [freesound.org](https://freesound.org/browse/tags/sound-effects/), while some sounds and especially music may be generated in Fruity Loops Digital Audio Workstation.
 
 **Deployment**  
 Unity provides project export through Gradle based build automation. While the initial platform target will be Android phones, if time permits, IOS will also be included. Finally, we would include deployment to desktops.
 
-## Non-Trivial Requirements - User experience / interface considerations (5)
+## Non-Trivial Requirements  
 **Simulates Real Science**  
 Invaders and their treatments are those that exist in real life, mirroring their actual relationships as far as which treatments work upon which bacteria and to what extent. Implementation should be relatively straightforward, hard-coding each actor's attributes and checking them when calculating damage done to a bacterium. The information used to determine these relationships has been generously laid bare by Dr. Morgan of the GVSU Biology Department.
 
@@ -67,8 +66,7 @@ Less frequently, the game will be exported to Android Studio to simulate gamepla
 Unit tests will be used where applicable, though the dependency of the code on the Unity engine makes this impractical or impossible in many cases.
 
 # Team Considerations
-## Division of Labor - Division of labor / work environment identified (10)
-Who is doing what and why: Capability? Interest?  
+## Division of Labor  
 
 For Game Development, it's hard to define three clear individual areas of development, and since deployment to iOS and Android is relatively easy through Unity, that will not be big enough of a task for one person. The most practical way to divide the labor will be by feature, early on. As we get closer to finishing implementing features to the project, we may be able to dedicate one person to graphic design, another to audio design, and the last to debugging. 
 
@@ -85,12 +83,18 @@ For each new feature we work on, we will test it out in its own individual devel
 
 # Deliverables of Milestones
 ### Sprint 1
-* Finish a solid foundation for basic TD game, which will include: Towers, Enemies, Paths, Points/Money, Health, and Win/Lose Conditions.
-* Implement a basic version of the "mutation" concept from Professor Morgan
-* Have a solid user interface system, including a functional main menu and a user-interface menu in-game
+* Finish a solid foundation for basic TD game, which will include: Towers, Enemies, Paths, Currency, Health, and Win/Lose Conditions.
+* Implement bacteria/antibiotic effectiveness relationships.
+* Implement a basic version of the mutation mechanic.
+* Have a solid user interface system, including a functional main menu and a user-interface menu in-game.
 ### Sprint 2
-* Flesh out the details that make the TD game unique - Mutation mode up and running and "tweakable" through debug-menu, allowing for users to play and tweak the values as they test to find the 'sweet' spot.
-* Fully functional Main Menu, including options menu, gameplay tweaking, etc.
+* Flesh out the details that make the TD game unique - Mutation mode up and running and "tweakable" through debug-menu, allowing for users to play and adjust the values as they test to find the 'sweet' spot.
+* Fully functional Main Menu and Options Menu.
+* Gameplay balancing.
+* Add levels.
+* Add sound effects.
 ### Sprint 3
 * Snuff out any rough-edges and make the product professional (debugging, replacing of 'placeholder' elements, etc.)
-* Ensure game works on every intended platform (Windows, Android, ios, etc.)
+* Ensure game works on every intended platform (Android, iOS, Windows)
+* Gameplay balancing.
+* Finalize art and audio assets.
