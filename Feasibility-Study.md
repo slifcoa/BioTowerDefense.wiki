@@ -49,6 +49,7 @@ While the mechanic of this feature should include a relatively simple procedure 
 
 **Professional-Level Quality**
 ![](https://thumbs.gfycat.com/PeriodicHandyIndianhare-size_restricted.gif)
+
 Small, but impactful details will be a cornerstone of the user experience with this game. Whether it is smooth scrolling menu transitions as depicted in the image above, or certain visual/audio queues in-game to enhance the experience (what some might refer to as 'gamefeel' or 'game juice').
 
 **Art**  
@@ -76,6 +77,7 @@ For Game Development, it's hard to define three clear individual areas of develo
 I have basic knowledge in C# programming and game development. This is my first project using the Unity engine so the learning curve is steep, but already I have gained a moderate grasp of how to use it effectively. I'm interested in all areas of the development, especially with implementing game logic and designing the graphics of the game.
 
 **Gary**  
+I've spent a good amount of time playing a variety of games and developing a suite of game 'tech-demos' throughout my life, and I think the game design is something I want to tackle. I have a base understanding of Unity and C# at the moment, and once I can get into the swing of things I will be focusing mainly on the interactions between game objects (How towers fire, different varieties of items/attacks/etc.) and the smaller details that make a game 'feel' good.
 
 ## Work Policies
 
@@ -83,7 +85,12 @@ For each new feature we work on, we will test it out in its own individual devel
 
 # Deliverables of Milestones
 ### Sprint 1
-
+* Finish a solid foundation for basic TD game, which will include: Towers, Enemies, Paths, Points/Money, Health, and Win/Lose Conditions.
+* Implement a basic version of the "mutation" concept from Professor Morgan
+* Have a solid user interface system, including a functional main menu and a user-interface menu in-game
 ### Sprint 2
-
+* Flesh out the details that make the TD game unique - Mutation mode up and running and "tweakable" through debug-menu, allowing for users to play and tweak the values as they test to find the 'sweet' spot.
+* Fully functional Main Menu, including options menu, gameplay tweaking, etc.
 ### Sprint 3
+* Snuff out any rough-edges and make the product professional (debugging, replacing of 'placeholder' elements, etc.)
+* Ensure game works on every intended platform (Windows, Android, ios, etc.)
