@@ -38,6 +38,8 @@ Audio resources may be used such as [Chiptone](http://sfbgames.com/chiptone/?s=e
 **Deployment**  
 Unity provides project export through Gradle based build automation. While the initial platform target will be Android phones, if time permits, IOS will also be included. Finally, we would include deployment to desktops.
 
+_Figure 3. App deployed onto a (Android) Google Pixel 2 Emulator.
+
 ## Non-Trivial Requirements  
 **Simulates Real Science**  
 Invaders and their treatments are those that exist in real life, mirroring their actual relationships as far as which treatments work upon which bacteria and to what extent. Implementation should be relatively straightforward, hard-coding each actor's attributes and checking them when calculating damage done to a bacterium. The information used to determine these relationships has been generously laid bare by Dr. Morgan of the GVSU Biology Department.
