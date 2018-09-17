@@ -1,8 +1,8 @@
 # Sean's Development Log
 
 ***
-### 09/16/18 ():
-
+### 09/16/18 (6 hours):
+Completed feasibility and feasibility presentation. Tinkered in Unity.
 ### 09/15/18 (4 hours):
 Worked on the feasibility study. Tested GitHub integration within Unity.
 ### 09/11/18 (2 hours):
@@ -22,4 +22,4 @@ Prospectus created and outlined, wiki sidebar formatted
 Journal created
 
 
-## Total time: 12.5 hours
+## Total time: 18.5 hours
