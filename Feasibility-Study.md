@@ -38,7 +38,8 @@ Audio resources may be used such as [Chiptone](http://sfbgames.com/chiptone/?s=e
 **Deployment**  
 Unity provides project export through Gradle based build automation. While the initial platform target will be Android phones, if time permits, IOS will also be included. Finally, we would include deployment to desktops.
 
-_Figure 3. App deployed onto a (Android) Google Pixel 2 Emulator.
+![Android Deployment](https://user-images.githubusercontent.com/23244484/45604919-1e425080-ba07-11e8-9d55-fe2b55cc8a63.png)
+_Figure 3. Deployment on a Google Pixel 2 (Android) emulator._
 
 ## Non-Trivial Requirements  
 **Simulates Real Science**  
