@@ -60,8 +60,6 @@ Small, but impactful details will be a cornerstone of the user experience with t
 The game has art that translates the microbiological setting.
 While not an imperative requirement, visual art will be fundamental in creating a cohesive and polished game. Ideally, we choose an art style that is within our artistic capabilities, does not require an inordinate amount of time, and clearly translates the game setting. This likely means a somewhat cartoonish depiction to which lo-fi, 8-bit sound effects/music will complement.
 
-### Wireframes
-
 ## Test Plan  
 
 The primary means of testing will be to run and play the game within the editor window. This provides feedback if the game does not run or if there is unexpected behavior, and is the only way to determine the state of balancing factors that affect the player's experience. More exhaustive playtesting will also be used, in which player inputs are used in unintended ways with the intention of breaking the game and exposing all bugs. Unity also includes a single frame advancer that allows greater scrutiny for debugging, as well as system resource metrics to monitor efficiency and see the effect of each new feature as it is added.
