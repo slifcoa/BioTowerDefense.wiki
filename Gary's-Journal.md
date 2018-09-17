@@ -18,4 +18,11 @@ Got a really rough project going, learning how Unity works along the way. Consis
 ### 09/10/18 (1.0 hours):
 Continued with demo and got towers to kill enemies via hitscan.
 
-## Total time: 9.1 hours
+### 09/16/18 (8.0 hours):
+Worked on Feasibility Report & Presentation.
+
+Continued fleshing out demo for most of the day, fixing bugs, reorganizing, learning git, learning Unity, fleshing out current features, etc.
+
+Namely: Wiki Menu, Transition System & Polishing, Music/Audio System, Animations, HP & Lose Condition, PreScene w/ General Function Game Object.
+
+## Total time: 17.1 hours
