@@ -2,7 +2,7 @@
 
 ## Total time: 15.4 hours
 
-### 09/15/18 (3.5 hours):
+### 09/16/18 (3.5 hours):
 Working on feasibility, decoding the pain that is git, and debugging features.
 
 ### 09/15/18 (2.5 hours):
