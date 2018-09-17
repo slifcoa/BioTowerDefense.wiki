@@ -1,6 +1,5 @@
-# Sean's Development Log
-
-***
+# Sean's Development Log  
+## Total Time: 18.5 hours
 ### 09/16/18 (6 hours):
 Completed feasibility and feasibility presentation. Tinkered in Unity.
 ### 09/15/18 (4 hours):
@@ -20,6 +19,3 @@ Wrote personal prospectus segments and found potential image editing software (G
 Prospectus created and outlined, wiki sidebar formatted
 ### 08/31/18 (0.1 hour):
 Journal created
-
-
-## Total time: 18.5 hours
