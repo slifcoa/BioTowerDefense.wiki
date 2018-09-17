@@ -9,7 +9,7 @@ The game will be built using the Unity game development engine. All scripts will
 ## Code Repository Organization  
 The following image shows the repository's directory structure. Additional subfolders will be added as needed. Unity specific directories such as Packages and Project Settings are not included here.  
 ![Repo Tree](https://user-images.githubusercontent.com/22190742/45592608-3c914900-b940-11e8-9673-fa2a81592c9e.png)  
-_Figure 3.  Repository tree_  
+_Figure 1.  Repository tree_  
 Prefabs and Scenes are Unity-specific. Prefabs are essentially classes for game components - useful if more than one is needed. Scenes define different game windows, including start, pause, and game-over screens, as well as a screen for each game level.
 
 ## System Organization - Software architecture/organization (10), Rationale for selected approach (5)
@@ -26,11 +26,11 @@ Ultimately, once the game has been installed on a user's phone, all game data wi
 
 All development will take place locally on each team member's personal computers, exclusively using Unity and its integration with Visual Studio.  
 ![editor](https://user-images.githubusercontent.com/22190742/45591370-d516d180-b91e-11e8-9b6d-e77b13bf9a42.PNG)  
-_Figure 1.  A Functional tech demo in the Unity editor. GitHub integration is shown on the right panel._
+_Figure 2.  A Functional tech demo in the Unity editor. GitHub integration is shown on the right panel._
 
 GNU Image Manipulation Program (GIMP) will be used to draw game sprites and backgrounds.   
 ![GIMP Example](https://user-images.githubusercontent.com/22190742/45591068-6a14cd00-b915-11e8-969b-a847392f349b.PNG)  
-_Figure 2.  A rough sketch in GIMP._
+_Figure 3.  A rough sketch in GIMP._
 
 
 Audio resources may be used such as [Chiptone](http://sfbgames.com/chiptone/?s=eNpjYGJ_wreMkdk14ZY2AxDUN4BIRneW3wzO9f_t_zOl7YUIyltCaJ8zEDpyBiofRqulQQ1hX2dsxDARyLD_DxGB0UQIMKDyYWbC7Kz_D4Ly_4F8ANbrMik.), [freesound.org](https://freesound.org/browse/tags/sound-effects/), while some sounds and especially music may be generated in Fruity Loops Digital Audio Workstation.
@@ -39,7 +39,7 @@ Audio resources may be used such as [Chiptone](http://sfbgames.com/chiptone/?s=e
 Unity provides project export through Gradle based build automation. While the initial platform target will be Android phones, if time permits, IOS will also be included. Finally, we would include deployment to desktops.
 
 ![Android Deployment](https://user-images.githubusercontent.com/23244484/45604919-1e425080-ba07-11e8-9d55-fe2b55cc8a63.png)
-_Figure 3. Deployment on a Google Pixel 2 (Android) emulator._
+_Figure 4. Deployment on a Google Pixel 2 (Android) emulator._
 
 ## Non-Trivial Requirements  
 **Simulates Real Science**  
