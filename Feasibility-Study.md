@@ -101,11 +101,11 @@ Each sprint will have its own sub-branch that acts as the master for that sprint
 * Flesh out the details that make the TD game unique - Mutation mode up and running and "tweakable" through debug-menu, allowing for users to play and adjust the values as they test to find the 'sweet' spot.
 * Fully functional Main Menu and Options Menu.
 * Gameplay balancing.
-* Add levels.
+* Add remaining levels (brain and liver).
 * Add sound effects.
 ### Sprint 3
 **Likely to change after sprint 2**
-* Snuff out any rough-edges and make the product professional (debugging, replacing of 'placeholder' elements, etc.)
-* Ensure game works on every intended platform (Android, iOS, Windows)
+* Snuff out any rough-edges and make the product professional (debugging, replacing of 'placeholder' elements, etc.).
+* Ensure game works on every intended platform (Android, then iOS and Windows).
 * Gameplay balancing.
 * Finalize art and audio assets.
