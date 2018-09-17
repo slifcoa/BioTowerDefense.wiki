@@ -1,19 +1,21 @@
-## Overview
+## Overview  
+Our team is tasked with building a Tower Defense styled game that applies the theme of Microbiology. The game will be designed to be deployed as a mobile application for Android and possibly for IOS. The invading enemies will be specific forms of actual bacteria, while the defending towers purchased and placed by the player will be the antibiotics used to attack them. Towers will thus prevent the invaders from infecting the player's vital organs like the heart, liver, and brain.  
+ 
+The game will be built upon a scientific foundation by reflecting real-world medical solutions used to treat these bacterial infections. Ideally, the user will play for the fun of the game while tacitly acquiring some knowledge about the nature of microbiological defense.
 
-Our team is tasked with building a Tower Defense styled game that applies the theme of Microbiology. The game will be designed to be deployed as a mobile application for Android and possibly for IOS. The invading enemies will be specific forms of bacteria, while the defending towers will be the antibiotics/medicine used to attack them. These towers will be preventing the invaders from infecting our vital organs, like the heart, liver, and brain. The game will uphold an educational value, as we will reflect the real world medical solutions used to treat these bacterial and viral infections. 
-
-# Technical Considerations
+# Technical Considerations  
 ## Languages / Frameworks  
 The game will be built using the Unity game development engine. All scripts will be written in C# using the Visual Studio IDE or Notepad++, whichever editor the developer prefers to use. The game will be developed using the 2D template on Unity. We will also potentially use the GameCenter and Google Play Game Services API's to implement online rankings.
 
 ## Code Repository Organization  
 The following image shows the repository's directory structure. Additional subfolders will be added as needed. Unity specific directories such as Packages and Project Settings are not included here.  
+
 ![Repo Tree](https://user-images.githubusercontent.com/22190742/45592608-3c914900-b940-11e8-9673-fa2a81592c9e.png)  
 _Figure 1.  Repository tree_  
+
 Prefabs and Scenes are Unity-specific. Prefabs are essentially classes for game components - useful if more than one is needed. Scenes define different game windows, including start, pause, and game-over screens, as well as a screen for each game level.
 
-## System Organization - Software architecture/organization (10), Rationale for selected approach (5)
-
+## System Organization  
 While development in Unity presents an initial learning curve, it will ultimately allow us to spend more time crafting features and polishing the game. With respect to the Model-View-Controller design pattern, Unity provides the game engine upon which the model is run, and communicates the model to the view. Our scripts will primarily serve as the game model and will be organized with respect to game objects where possible. A single script will handle the detection and communication of player input to other objects.  
 
 With less back-end functionality to implement, we are then able to focus development on features that affect gameplay. Unity also streamlines user interface and level building, allowing the manual addition of buttons and graphics within a Scene preview window in the editor. This way, our code only has to deal with handling the action of a button, and not loading and rendering it.
@@ -23,24 +25,30 @@ We will not need any external APIs for development outside of Unity's builtins, 
 Ultimately, once the game has been installed on a user's phone, all game data will be stored locally and will not need to access a database. 
 
 ## Development  
-
 All development will take place locally on each team member's personal computers, exclusively using Unity and its integration with Visual Studio.  
-![editor](https://user-images.githubusercontent.com/22190742/45591370-d516d180-b91e-11e8-9b6d-e77b13bf9a42.PNG)  
-_Figure 2.  A Functional tech demo in the Unity editor. GitHub integration is shown on the right panel._
 
-GNU Image Manipulation Program (GIMP) will be used to draw game sprites and backgrounds.   
+![editor](https://user-images.githubusercontent.com/22190742/45605625-42546080-ba0c-11e8-8a21-7f7587a77bd8.PNG)  
+
+_Figure 2.  A semi-functional demo in the Unity editor._   
+  
+GNU Image Manipulation Program (GIMP) will be used to draw game sprites and backgrounds.  
+
 ![GIMP Example](https://user-images.githubusercontent.com/22190742/45591068-6a14cd00-b915-11e8-969b-a847392f349b.PNG)  
-_Figure 3.  A rough sketch in GIMP._
 
-
+_Figure 3.  A rough sketch in GIMP._  
+  
 Audio resources may be used such as [Chiptone](http://sfbgames.com/chiptone/?s=eNpjYGJ_wreMkdk14ZY2AxDUN4BIRneW3wzO9f_t_zOl7YUIyltCaJ8zEDpyBiofRqulQQ1hX2dsxDARyLD_DxGB0UQIMKDyYWbC7Kz_D4Ly_4F8ANbrMik.), [freesound.org](https://freesound.org/browse/tags/sound-effects/), while some sounds and especially music may be generated in Fruity Loops Digital Audio Workstation.
 
+Click [**here**](https://www.youtube.com/watch?v=C5nqxzj2FPo&feature=youtu.be) for a demo of the product of these applications. (YouTube)  
+
 **Deployment**  
-Unity provides project export through Gradle based build automation. While the initial platform target will be Android phones, if time permits, IOS will also be included. Finally, we would include deployment to desktops.
+Unity provides project export through Gradle based build automation. While the initial platform target will be Android phones, if time permits, IOS and a desktop application would be included.  
 
 ![Android Deployment](https://user-images.githubusercontent.com/23244484/45604919-1e425080-ba07-11e8-9d55-fe2b55cc8a63.png)
-_Figure 4. Deployment on a Google Pixel 2 (Android) emulator._
 
+_Figure 4. Deployment on a Google Pixel 2 (Android) emulator._  
+  
+  
 ## Non-Trivial Requirements  
 **Simulates Real Science**  
 Invaders and their treatments are those that exist in real life, mirroring their actual relationships as far as which treatments work upon which bacteria and to what extent. Implementation should be relatively straightforward, hard-coding each actor's attributes and checking them when calculating damage done to a bacterium. The information used to determine these relationships has been generously laid bare by Dr. Morgan of the GVSU Biology Department.
@@ -50,11 +58,6 @@ Bacterial invaders have a random chance of developing resistance to certain weap
 This requirement will likely be honed over multiple iterations and significant playtesting. In essence, this mechanic is meant to simulate the dynamic reality of bacterial resistance in the clinical setting while making gameplay more dynamic through an element of randomness. Once a bacterium becomes resistant to an antibiotic drug, the drug will then be useless against that type of bacterium. Resistance probability increases for an antibiotic the more that antibiotic is used, to a greater extent for weaker antibiotics. This will prompt the player to be conscientious of how reliant they are upon a single treatment to decrease the frequency of bacterial resistance. 
 
 While the mechanic of this feature should include a relatively simple procedure of checking enemy spawns against global resistance probability variables, it may prove the most challenging to balance. Factors to consider include keeping it grounded in reality while providing an interesting and challenging gameplay experience, while not overwhelming or confusing the player on top of existing mechanics. To help achieve this, as a general rule, the less frequently mutations occur, the more difficult they should be to combat.
-
-**Professional-Level Quality**
-![](https://thumbs.gfycat.com/PeriodicHandyIndianhare-size_restricted.gif)
-
-Small, but impactful details will be a cornerstone of the user experience with this game. Whether it is smooth scrolling menu transitions as depicted in the image above, or certain visual/audio queues in-game to enhance the experience (what some might refer to as 'gamefeel' or 'game juice').
 
 **Art**  
 The game has art that translates the microbiological setting.
