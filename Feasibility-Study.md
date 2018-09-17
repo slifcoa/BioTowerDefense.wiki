@@ -20,12 +20,11 @@ While development in Unity presents an initial learning curve, it will ultimatel
 
 With less back-end functionality to implement, we are then able to focus development on features that affect gameplay. Unity also streamlines user interface and level building, allowing the manual addition of buttons and graphics within a Scene preview window in the editor. This way, our code only has to deal with handling the action of a button, and not loading and rendering it.
 
-We will not need any external APIs for development outside of Unity's builtins, though external software will be used for asset creation. 
-
-Ultimately, once the game has been installed on a user's phone, all game data will be stored locally and will not need to access a database. 
+We will not need any external APIs for development outside of Unity's builtins, though external software will be used for asset creation. The 
+Ultimately, once the game has been installed on a user's phone, all game data will be stored locally within a JSON file and will not need to access a database. 
 
 ## Development  
-All development will take place locally on each team member's personal computers, exclusively using Unity and its integration with Visual Studio.  
+All development will take place locally on each team member's personal computers, exclusively using Unity in conjunction with Visual Studio or Notepad++. Several external programs will be used for asset creation, as follows.
 
 ![editor](https://user-images.githubusercontent.com/22190742/45605625-42546080-ba0c-11e8-8a21-7f7587a77bd8.PNG)  
 
@@ -42,7 +41,7 @@ Audio resources may be used such as [Chiptone](http://sfbgames.com/chiptone/?s=e
 Click [**here**](https://www.youtube.com/watch?v=C5nqxzj2FPo&feature=youtu.be) for a demo of the product of these applications. (YouTube)  
 
 **Deployment**  
-Unity provides project export through Gradle based build automation. While the initial platform target will be Android phones, if time permits, IOS and a desktop application would be included.  
+Unity provides project export through Gradle based build automation. For Android, the resultant APK (Android PacKage) will be published in the Google Play store. While the initial platform target will be Android phones, if time permits, IOS and  desktop will be included.  
 
 ![Android Deployment](https://user-images.githubusercontent.com/23244484/45604919-1e425080-ba07-11e8-9d55-fe2b55cc8a63.png)
 
