@@ -90,17 +90,21 @@ Each sprint will have its own sub-branch that acts as the master for that sprint
 
 # Deliverables of Milestones
 ### Sprint 1
-* Finish a solid foundation for basic TD game, which will include: Towers, Enemies, Paths, Currency, Health, and Win/Lose Conditions.
+* Finish a solid foundation for basic TD game, which will include: towers, enemies, paths, currency, health, and win/loss conditions.
 * Implement bacteria/antibiotic effectiveness relationships.
 * Implement a basic version of the mutation mechanic.
 * Have a solid user interface system, including a functional main menu and a user-interface menu in-game.
+* Add basic sound effects for critical events.
+* Add basic art assets to demonstrate the intended 8-bit theme.
 ### Sprint 2
+**Likely to change after sprint 1**
 * Flesh out the details that make the TD game unique - Mutation mode up and running and "tweakable" through debug-menu, allowing for users to play and adjust the values as they test to find the 'sweet' spot.
 * Fully functional Main Menu and Options Menu.
 * Gameplay balancing.
 * Add levels.
 * Add sound effects.
 ### Sprint 3
+**Likely to change after sprint 2**
 * Snuff out any rough-edges and make the product professional (debugging, replacing of 'placeholder' elements, etc.)
 * Ensure game works on every intended platform (Android, iOS, Windows)
 * Gameplay balancing.
