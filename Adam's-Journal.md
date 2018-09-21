@@ -1,6 +1,12 @@
 # Adam's Development Log
 
-## Total time: 15.4 hours
+## Total time: 18.9 hours
+
+### 09/19/18 (2.0 hours):
+Had a team meeting via Discord, and began adding issues into Zenhub.
+
+### 09/18/18 (1.5 hours):
+Researched more on ZenHub and added rough idea of Epics and issues into Google Doc.
 
 ### 09/16/18 (3.5 hours):
 Working on feasibility, decoding the pain that is git, and debugging features.
