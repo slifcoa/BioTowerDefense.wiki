@@ -1,5 +1,7 @@
 # Gary's Development Log
 
+## Total time: 22.1 hours
+
 ### 09/28/18 (2.0 hours):
 Worked with Sean to correct Camera issues and successfully migrate to new system.
 
@@ -30,6 +32,3 @@ Did a refresher run through Unity, just doing a demo messing around with sprites
 
 ### 08/31/18 (0.1 hours):
 Journal created.
-
-
-## Total time: 22.1 hours
