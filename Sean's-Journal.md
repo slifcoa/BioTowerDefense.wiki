@@ -1,5 +1,11 @@
 # Sean's Development Log  
-## Total Time: 18.5 hours
+## Total Time: 27.5 hours
+### 09/28/18 (3 hours):
+Realized changing scenes deletes old instances(& their scripts).. that MainCamera is not global to program. Minor changes, works great!
+### 09/27/18 (4 hours):
+Wrote bulk of camera movement changes.
+### 09/26/18 (2 hours):
+Reviewed code and began tweaking camera movement logic.
 ### 09/16/18 (6 hours):
 Completed feasibility and feasibility presentation. Tinkered in Unity.
 ### 09/15/18 (4 hours):
