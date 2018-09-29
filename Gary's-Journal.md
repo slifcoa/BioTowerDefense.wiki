@@ -1,6 +1,6 @@
 # Gary's Development Log
 
-## Total time: 22.1 hours
+## Total Time: 22.1 hours
 
 ### 09/28/18 (2.0 hours):
 Worked with Sean to correct Camera issues and successfully migrate to new system.
