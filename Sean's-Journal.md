@@ -1,5 +1,10 @@
 # Sean's Development Log  
-## Total Time: 27.5 hours
+## Total Time: 30.5 hours
+### 09/30/18 (1 hour):
+Threw in other basic functionality into Enemy. 
+### 09/29/18 (2 hours):
+Implemented nested dictionaries as solution for bacteria/antibiotic relationship damage multiplier lookup.
+Rewrote Enemy class to be more efficient. Struggled because of an inane oversight for far too long.
 ### 09/28/18 (3 hours):
 Realized changing scenes deletes old instances(& their scripts).. that MainCamera is not global to program. Minor changes, works great!
 ### 09/27/18 (4 hours):
