@@ -1,6 +1,18 @@
 # Adam's Development Log
 
-## Total time: 18.9 hours
+## Total time: 34.9 hours
+
+### 09/30/18 (3.0 hours):
+Cleaned up tower placement code and improved performance of the code. 
+
+### 09/29/18 (5.0 hours):
+Designed the collision detection for tower placements using raycast, almost when crazy, then figured out on car ride home what my problem was, and fixed/finished tower placement system.
+
+### 09/28/18 (6.0 hours):
+Kept working on Tower Placement system until my mind went numb.
+
+### 09/27/18 (2.0 hours):
+Began working on Tower Placement System
 
 ### 09/19/18 (2.0 hours):
 Had a team meeting via Discord, and began adding issues into Zenhub.
