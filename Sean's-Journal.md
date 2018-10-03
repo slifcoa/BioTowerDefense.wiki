@@ -1,5 +1,8 @@
 # Sean's Development Log  
-## Total Time: 30.5 hours
+## Total Time: 34.5 hours
+### 10/01/18 (4 hours):
+Created EnemyManager. It spawns randomly from weighted enemies, has a spawning burstMode, and divides spawning into waves. 
+Also wrestled with git for a little bit.
 ### 09/30/18 (1 hour):
 Threw in other basic functionality into Enemy. 
 ### 09/29/18 (2 hours):
