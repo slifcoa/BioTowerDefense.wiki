@@ -31,9 +31,6 @@ We have successfully implemented all essential game mechanics. Enemies spawn and
 
 All intended menus have been implemented with all core and some non-essential functionality. The art style for menus and the game was initially a lo-fi, 8-bit theme, though this has since been supplanted by a more modern, minimalist theme that we think will be approachable by a wider audience while achieving our requirement of being relatively easy to design yet polished looking. 
 
-**Requirement Complexity**  
-As projected, all requirements have been achieved within the sprint duration without much necessity for last-minute crunching. 
-
 **Involvement**  
 All team members have contributed significantly and continuously. ZenHub has been useful in tracking who is working on an issue, though our communication has been continuous enough that checking the ZenHub columns has become more of an afterthought. All members share enough of an interest in the success of the project to produce quality results completed in a timely manner. The success of the project being more important than our individual preferences has allowed open communication for the give and take of ideas and the discussion of their pros and cons without impasse.
 
@@ -58,5 +55,18 @@ Mostly as a way to reduce the amount of items to update and keep track of in Uni
 An added dimension of gameplay will be choosing between three tower types. Each antibiotic will have three modes of firing projectiles: The standard, rapid pea-shooter, slower area of effect projectiles, and a slower but more powerful enemy penetrating laser. Development of this addition will benefit from having generalized prefabs as previously mentioned.
 
 ## Burn Down Chart  
+![Burndown](https://user-images.githubusercontent.com/22190742/46588082-21f45080-ca64-11e8-9045-96f00b71788c.png)  
+_Figure 1.  Sprint 1 burndown chart_  
+
+
+**Requirement Complexity**  
+As projected, all requirements have been achieved within the sprint duration without much necessity for last-minute crunching. 
+
+No issues have been moved to Sprint 2.
+
+**Issues Created**
+
+
 
 ## Conclusion  
+
