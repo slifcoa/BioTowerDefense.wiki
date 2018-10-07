@@ -1,5 +1,9 @@
 # Sean's Development Log  
-## Total Time: 34.5 hours
+## Total Time: 41.5 hours
+### 10/06/18 (3 hours):
+Linked up scripts to make relationships work. Added health bars. Tweaked UI.
+### 10/05/18 (4 hours):
+voip with team while making edits.
 ### 10/01/18 (4 hours):
 Created EnemyManager. It spawns randomly from weighted enemies, has a spawning burstMode, and divides spawning into waves. 
 Also wrestled with git for a little bit.
