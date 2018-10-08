@@ -2,7 +2,7 @@
 
 ## Total Time: 39.1 hours
 
-### 10/07/18 (7 hours):
+### 10/07/18 (8 hours):
 Researched more about Unity, fixed issues, created options menu, and worked on presentation slides + demo vids
 
 ### 10/05/18 (5 hours):
