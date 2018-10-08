@@ -70,6 +70,7 @@ Though the burndown chart does not express it, all requirements have been achiev
 * Polish graphics
 * Improve enemy appearance and animations
 * Improve tower appearance and animations
+* Expand Encyclopedia Contents
 
 ## Conclusion  
 Our progress is on par with our estimations and we have the foundation of a game. This has come as the result of regular communication and a mutual desire to build a quality product, which will be essential in discussing the nuances of how the game should be balanced in the remaining sprints.
