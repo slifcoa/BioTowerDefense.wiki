@@ -54,19 +54,26 @@ Mostly as a way to reduce the amount of items to update and keep track of in Uni
 **Tower Types**  
 An added dimension of gameplay will be choosing between three tower types. Each antibiotic will have three modes of firing projectiles: The standard, rapid pea-shooter, slower area of effect projectiles, and a slower but more powerful enemy penetrating laser. Development of this addition will benefit from having generalized prefabs as previously mentioned.
 
-## Burn Down Chart  
+## Burndown Chart  
 ![Burndown](https://user-images.githubusercontent.com/22190742/46588082-21f45080-ca64-11e8-9045-96f00b71788c.png)  
 _Figure 1.  Sprint 1 burndown chart_  
 
-
+Our burndown chart appears to reflect a lengthy term of procrastination followed by last-minute crunching, though this was not the case. It instead reflects the ambiguity of determining the point at which a feature can be considered closed. Many features had a foundation early on yet remained in Development or the Review/QA pipeline since they required continuous updates to conform to new developments in the rest of the program. In the future, we will close issues once the foundation or core functionality for a feature has been built, despite the necessity of revisiting it.
+ 
 **Requirement Complexity**  
-As projected, all requirements have been achieved within the sprint duration without much necessity for last-minute crunching. 
+Though the burndown chart does not express it, all requirements have been achieved within the sprint duration without much necessity for last-minute crunching. As a result, no issues have been pushed back to Sprint 2. While our general notions of what we could accomplish in the time frame were fairly accurate, the numeric complexity estimations for each issue could have been better. Specifically, higher complexities could be defined by issues that are less definable, meaning tasks that do not have an obvious solution and may take more time to research. 
 
-No issues have been moved to Sprint 2.
-
-**Issues Created**
-
-
+**Issues Created**  
+* Additional level(s)  
+* Add tower firing types  
+* Increase text resolution  
+* Generalize prefabs  
+* Balance projectile speed with enemy movement speed
+* Balance the quantity of enemies per wave
+* Balance tower cost in relation to profit per enemy
+* Polish graphics
+* Improve enemy appearance and animations
+* Improve tower appearance and animations
 
 ## Conclusion  
-
+Our progress is on par with our estimations and we have the foundation of a game. This has come as the result of regular communication and a mutual desire to build a quality product, which will be essential in discussing the nuances of how the game should be balanced in the remaining sprints.
