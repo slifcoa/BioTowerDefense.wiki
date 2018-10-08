@@ -71,6 +71,7 @@ Though the burndown chart does not express it, all requirements have been achiev
 * Balance projectile speed with enemy movement speed
 * Balance the quantity of enemies per wave
 * Balance tower cost in relation to profit per enemy
+* Balance mutation mechanic
 * Polish graphics
 * Improve enemy appearance and animations
 * Improve tower appearance and animations
