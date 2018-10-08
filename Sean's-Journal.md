@@ -1,6 +1,8 @@
 # Sean's Development Log  
-## Total Time: 41.5 hours
-### 10/06/18 (3 hours):
+## Total Time: 48.5 hours
+### 10/07/18 (6 hours):
+Implemented mutation mechanic. Wrote Sprint 1 report after discussion. 
+### 10/06/18 (4 hours):
 Linked up scripts to make relationships work. Added health bars. Tweaked UI.
 ### 10/05/18 (4 hours):
 voip with team while making edits.
