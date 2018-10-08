@@ -1,6 +1,15 @@
 # Gary's Development Log
 
-## Total Time: 22.1 hours
+## Total Time: 36.1 hours
+
+10/07/18 (5 hours):
+Researched more about Unity, fixed issues, created options menu, and worked on presentation slides + demo vids
+
+10/05/18 (5 hours):
+VoIP with team while making edits.
+
+10/04/18 (4 hours):
+Created basic tower and projectile system.
 
 ### 09/28/18 (2.0 hours):
 Worked with Sean to correct Camera issues and successfully migrate to new system.
