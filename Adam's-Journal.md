@@ -1,6 +1,6 @@
 # Adam's Development Log
 
-## Total time: 34.9 hours
+## Total time: 52.4 hours
 
 ### 10/07/18 (7.5 hours):
 Designed In-Game Tower labeling system, added Sell Tower functionality, began to implement tower management script.
@@ -11,8 +11,8 @@ Worked on hover over tower game labeling.
 ### 10/05/18 (5.0 hours):
 Discord Meeting with my team plus additional code cleaning beforehand.
 
-### 09/29/18 (5.0 hours):
-
+### 10/04/18 (4.0 hours):
+Converted all 3D collision handling to 2D collisions. Began adding currency handling.
 
 ### 09/30/18 (3.0 hours):
 Cleaned up tower placement code and improved performance of the code. 
