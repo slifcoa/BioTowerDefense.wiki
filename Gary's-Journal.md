@@ -1,6 +1,6 @@
 # Gary's Development Log
 
-## Total Time: 38.1 hours
+## Total Time: 39.1 hours
 
 ### 10/07/18 (7 hours):
 Researched more about Unity, fixed issues, created options menu, and worked on presentation slides + demo vids
