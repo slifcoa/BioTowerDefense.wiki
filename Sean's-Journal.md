@@ -1,5 +1,9 @@
 # Sean's Development Log  
-## Total Time: 50.5 hours
+## Total Time: 57.5 hours
+### 10/23/18 (4 hours):
+Finished generalizing Enemy prefab.
+### 10/22/18 (3 hours):
+Started generalizing enemies to a single Enemy prefab. Added issues to Sprint 2.
 ### 10/07/18 (6 hours):
 Implemented mutation mechanic. Wrote Sprint 1 report after discussion. 
 ### 10/06/18 (4 hours):
