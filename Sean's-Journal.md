@@ -1,5 +1,9 @@
 # Sean's Development Log  
-## Total Time: 57.5 hours
+## Total Time: 63.5 hours
+### 10/27/18 (2 hours):
+Worked backward to make code runnable. It's cleaner now?
+### 10/26/18 (4 hours):
+Wrestled with subclassing and making the code make more sense. I lost.
 ### 10/23/18 (4 hours):
 Finished generalizing Enemy prefab.
 ### 10/22/18 (3 hours):
