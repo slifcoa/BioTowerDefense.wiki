@@ -1,6 +1,9 @@
 # Gary's Development Log
 
-## Total Time: 47 hours
+## Total Time: 52 hours
+
+### 10/28/18 (5 hours):
+Created tower types, updated general code, improved misc. art
 
 ### 10/27/18 (8 hours):
 Over the course of the day, worked on tower script updates and completely overhauled art style.
