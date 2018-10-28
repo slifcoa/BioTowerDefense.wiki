@@ -2,6 +2,9 @@
 
 ## Total Time: 39.1 hours
 
+### 10/27/18 (6 hours):
+Over the course of the day, worked on tower script updates and completely overhauled art style.
+
 ### 10/07/18 (8 hours):
 Researched more about Unity, fixed issues, created options menu, and worked on presentation slides + demo vids
 
