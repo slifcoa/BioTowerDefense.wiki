@@ -1,8 +1,8 @@
 # Gary's Development Log
 
-## Total Time: 45.1 hours
+## Total Time: 47.1 hours
 
-### 10/27/18 (6 hours):
+### 10/27/18 (8 hours):
 Over the course of the day, worked on tower script updates and completely overhauled art style.
 
 ### 10/07/18 (8 hours):
