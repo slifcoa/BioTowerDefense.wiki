@@ -2,10 +2,10 @@
 
 ## Total Time: 62 hours
 
-10/30/2018 (4 hours):
+### 10/30/2018 (4 hours):
 Meeting with Professor Morgan, and secondary meeting with team afterwards - lot of good discussion and planning, we're definitely on track now.
 
-10/29/18 (8 hours):
+### 10/29/18 (8 hours):
 VOIP with team, cranked out a good amount of work. Waypoint detection is now automatic, making new levels should be much smoother now. Added second level option.
 
 ### 10/28/18 (5 hours):
