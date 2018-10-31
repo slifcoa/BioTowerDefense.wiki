@@ -1,5 +1,14 @@
 # Sean's Development Log  
-## Total Time: 63.5 hours
+## Total Time: 82 hours
+### 10/30/18 (8 hours):
+Very productive meeting with Dr. Morgan about mutation mechanic.
+Finished animations.
+Reworked mutation. Enemies now roll to mutate on hit. Tower placement increases chances.
+### 10/29/18 (8 hours):
+VOIP with team. Changed tower colors. Enemy health bar colors show resistance level.
+Worked on animations.
+### 10/28/18 (2.5 hours):
+Began messing with 3D images in Microsoft Paint 3D for animation generation.
 ### 10/27/18 (2 hours):
 Worked backward to make code runnable. It's cleaner now?
 ### 10/26/18 (4 hours):
