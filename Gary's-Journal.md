@@ -1,6 +1,12 @@
 # Gary's Development Log
 
-## Total Time: 52 hours
+## Total Time: 62 hours
+
+10/30/2018 (2 hours):
+Meeting with Professor Morgan, 
+
+10/29/18 (8 hours):
+VOIP with team, cranked out a good amount of work. Waypoint detection is now automatic, making new levels should be much smoother now. Added second level option.
 
 ### 10/28/18 (5 hours):
 Created tower types, updated general code, improved misc. art
