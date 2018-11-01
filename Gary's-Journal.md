@@ -1,6 +1,6 @@
 # Gary's Development Log
 
-## Total Time: 62 hours
+## Total Time: 64 hours
 
 ### 11/1/2018 (2 hours):
 Reworked particle system and misc changes
