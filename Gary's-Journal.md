@@ -2,6 +2,9 @@
 
 ## Total Time: 62 hours
 
+### 11/1/2018 (2 hours):
+Reworked particle system and misc changes
+
 ### 10/30/2018 (4 hours):
 Meeting with Professor Morgan, and secondary meeting with team afterwards - lot of good discussion and planning, we're definitely on track now.
 
