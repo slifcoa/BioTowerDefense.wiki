@@ -1,7 +1,7 @@
 # Sprint 2 Report
 ### Prepared by Sean Aubrey, Adam Slifco, Gary Fleming
 
-## Intended Progress -- Adam's Working on
+## Intended Progress
 The overall goal of Sprint 2 was to polish and flesh out the base game that was created in Sprint 1.
 
 #### Level Extensibility
