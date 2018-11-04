@@ -3,29 +3,29 @@
 
 ## Intended Progress
 The goal of sprint2 was to polish and flesh out the base game that was created in sprint1.
----
+TODO___
 
 
 ## Progress Reflection  
----
+TODO___
 
 **Involvement**  
----
+TODO___
 
 
 ## Problems Encountered  
----
+TODO___
 
 
 ## Projected Progress  
----
+TODO___
 
 
 ## Burndown Chart  
----
+TODO___
 
 
 ## Conclusion  
----
+TODO___
 
 
