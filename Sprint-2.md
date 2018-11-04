@@ -23,12 +23,17 @@ TODO___
 TODO___
 
 
-## Problems Encountered  
-TODO___
+## Problems Encountered 
+ 
+We didn't encounter any major technical issues this sprint, however we still encountered some minor issues with Git, mainly with including Game.unity changes in our commits.
 
+#### Game.Unity file
+With Unity, an external editor is required to write/modify scripts. With auto-save on in the editor, changes made in the scripts are automatically tracked by Github. The issue is that the Game.Unity file is only modified inside of Unity and doesn't auto-save, so it needs to be manually saved in order for the changes to be tracked by Git. This has led to multiple occurrences where one of us forgets to save our Game.Unity changes before pushing, which results in errors for the other two when they pull those changes.
 
 ## Projected Progress  
+
 TODO___
+
 #### Improve & Finalize Aesthetics.
 
 #### Gameplay balancing.
