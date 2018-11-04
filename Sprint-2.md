@@ -1,14 +1,20 @@
 # Sprint 2 Report
-### Prepared by Sean Aubrey, Adam Silfco, Gary Fleming
+### Prepared by Sean Aubrey, Adam Slifco, Gary Fleming
 
 ## Intended Progress -- Adam's Working on
-The goal of sprint2 was to polish and flesh out the base game that was created in sprint1.
+The overall goal of Sprint 2 was to polish and flesh out the base game that was created in Sprint 1.
 
-#### Improve Overall Mechanics
+#### Level Extensibility
+While consistent reliance upon the encapsulation of code to ease integration and extensibility has proven itself useful, we have mostly designed our scripts as though only existing within a single level of the game. Sprint 2 will include adding more levels, which may require significant redesign in certain areas of the code to account for what must be reset between levels. While this is not anticipated to be a major impasse, it is difficult to determine the complexity of the issue until we have begun to solve it. This should be a high priority concern in Sprint 2.
+
+#### Generalizing Prefabs
+Mostly as a way to reduce the amount of items to update and keep track of in Unity's interface, we intend to delineate between enemy and tower types within the code rather than by having multiple "prefabs" for each tower and instance type. Prefabs are essentially GameObject classes that encapsulate the object's functions, graphics, and audio. This will not effect the game's functionality but will be significant to ease development.
+
+#### Tower Types
+An added dimension of gameplay will be choosing between three tower types. Each antibiotic will have three modes of firing projectiles: The standard, rapid pea-shooter, slower area of effect projectiles, and a slower but more powerful enemy penetrating laser. Development of this addition will benefit from having generalized prefabs as previously mentioned.
+
 #### Enhance Aesthetics
-
-TODO___
-
+Since design is more of an iterative process. We plan to improve the visuals of our enemies and towers so that they more accurately reflect their real life representations. We also plan to enhance the design of many other areas of our game, like the main menu, in-game menu, and encyclopedia area.
 
 ## Progress Reflection  
 TODO___
