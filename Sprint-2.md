@@ -14,7 +14,7 @@ Mostly as a way to reduce the amount of items to update and keep track of in Uni
 An added dimension of gameplay will be choosing between three tower types. Each antibiotic will have three modes of firing projectiles: The standard, rapid pea-shooter, slower area of effect projectiles, and a slower but more powerful enemy penetrating laser. Development of this addition will benefit from having generalized prefabs as previously mentioned.
 
 #### Enhance Aesthetics
-Since design is more of an iterative process. We plan to improve the visuals of our enemies and towers so that they more accurately reflect their real life representations. We also plan to enhance the design of many other areas of our game, like the main menu, in-game menu, and encyclopedia area.
+Since design is more of an iterative process. We plan to improve the visuals of our enemies and towers so that they more accurately reflect their real life representations. We also plan to enhance the design of many other areas of our game, like the main menu, in-game menu, and encyclopedia area. This iteration will serve as a stepping stone to finalizing our designs after this sprint.
 
 ## Progress Reflection  
 TODO___
