@@ -23,7 +23,11 @@ TODO___
 
 ## Projected Progress  
 TODO___
+#### Improve & Finalize Aesthetics.
 
+#### Gameplay balancing.
+
+#### Application Deployment.
 
 ## Burndown Chart  
 TODO___
