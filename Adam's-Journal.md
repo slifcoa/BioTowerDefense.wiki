@@ -1,6 +1,39 @@
 # Adam's Development Log
 
-## Total time: 52.4 hours
+## Total time: 86.5 hours
+
+### 11/3/18 (4.0 hours):
+Worked on Sprint 2 report.
+
+### 11/2/18 (5.6 hours):
+Fixed tower placement issues with isometric design, also fixed iOS bug that was occurring by redesigning enemy-waypoint algorithm. 
+
+### 10/31/18 (1.0 hours):
+tweaked side menu designs a little more. 
+
+### 10/30/18 (4.0 hours):
+Created new designs for the side menu.
+
+### 10/29/18 (3.0 hours):
+Finished designing side menu scrolling.
+
+### 10/28/18 (9.0 hours):
+Met with group on Discord, began implementing side menu scrolling functionality. 
+
+### 10/27/18 (1.5 hours):
+cleaned up code, discovered bug on iOS version. Researched to find the reason for issue. 
+ 
+### 10/17/18 (1.0 hours):
+Modified Loading Towers to prevent redundant looping. 
+
+### 10/12/18 (2.0 hours):
+Reworked Tower placement system, switched from ray casting to collider triggers.
+
+### 10/10/18 (1.0 hours):
+Met with Professor Morgan.
+
+### 10/08/18 (2.0 hours):
+Prepped for our Sprint report. 
 
 ### 10/07/18 (7.5 hours):
 Designed In-Game Tower labeling system, added Sell Tower functionality, began to implement tower management script.
