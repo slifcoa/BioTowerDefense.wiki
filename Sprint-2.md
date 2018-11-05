@@ -45,6 +45,8 @@ In order to help speed up and improve the efficiency of the balancing process. W
 
 ## Burndown Chart  
 ![Screen Shot 2018-11-04 at 8.07.09 PM.png](https://images.zenhubusercontent.com/5b8450715f092e1fc804d70f/ea4983df-11c3-4731-be41-7854ee6e8699)
+_Figure 1.  Sprint 2 burndown chart_  
+
 
 While this chart doesn't replicate the slope of an ideal burn-down chart. We made improvements from the previous sprint. This is in large part because we have a more clearer idea of when to close an issue. We now understand that it is inevitable that some closed issues may have to reopened again. As shown by the chart, we tend to do our best work over the weekends.  
 ## Conclusion  
