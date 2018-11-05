@@ -35,6 +35,7 @@ With Unity, an external editor is required to write/modify scripts. With auto-sa
 Since we had to rework more of the features than we originally anticipated, we decided to push back most of the gameplay balancing to the next sprint.  
 
 #### Improve & Finalize Aesthetics.
+When it comes to making mobile games entertaining, impressive graphical designs is one of the main principles that must be demonstrated. We already began to improve some of the designs of our game and will look to begin iterating and reviewing designs more frequently this sprint, so that we can finalize the game graphics towards the end of the sprint. 
 
 #### Gameplay balancing.
 
