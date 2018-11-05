@@ -1,5 +1,9 @@
 # Sean's Development Log  
-## Total Time: 82 hours
+## Total Time: 89 hours
+### 11/4/18 (5 hours):
+Refactored LoadTowers. Edited Sprint 2 report.
+### 11/3/18 (2 hours):
+Refined mutation. Main menu animations.
 ### 10/30/18 (8 hours):
 Very productive meeting with Dr. Morgan about mutation mechanic.
 Finished animations.
