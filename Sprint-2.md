@@ -44,7 +44,7 @@ In order for the game to be great, users must want to play the game repeatedly. 
 In order to help speed up and improve the efficiency of the balancing process. We plan to Get a build of our game onto the Google Play Store and the iOS app store. Both stores have allow for beta testing, so we will be able to let our friends and family members test out our game before actually publishing it globally. 
 
 ## Burndown Chart  
-
+![Screen Shot 2018-11-04 at 8.07.09 PM.png](https://images.zenhubusercontent.com/5b8450715f092e1fc804d70f/ea4983df-11c3-4731-be41-7854ee6e8699)
 
 
 ## Conclusion  
