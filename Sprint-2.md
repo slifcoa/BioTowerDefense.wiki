@@ -49,6 +49,13 @@ _Figure 1.  Sprint 2 burndown chart_
 
 
 While this chart doesn't replicate the slope of an ideal burn-down chart. We made improvements from the previous sprint. This is in large part because we have a more clearer idea of when to close an issue. We now understand that it is inevitable that some closed issues may have to reopened again. As shown by the chart, we tend to do our best work over the weekends.  
+
+#### Issues Moved to Sprint 3. 
+* Balance projectile speed with enemy movement speed
+* Balance the quantity of enemies per wave
+* Balance tower cost in relation to profit per enemy
+* Balance mutation mechanic
+
 ## Conclusion  
 We made substantial progress this sprint. While we weren't able to achieve everything that we originally had planned, a few features required more work than we originally expected. We managed to complete the sprint without encountering any major technical issues and have gained a better understanding of how to use Git. This had made it much easier to focus on actual development of the game and avoid any setbacks. 
 
