@@ -1,6 +1,9 @@
 # Gary's Development Log
 
-## Total Time: 64 hours
+## Total Time: 68 hours
+
+### 11/3/2018 (4 hours):
+Worked on the Sprint 2 pres, added AOE visuals, etc. 
 
 ### 11/1/2018 (2 hours):
 Reworked particle system and misc changes
