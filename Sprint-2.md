@@ -56,6 +56,12 @@ While this chart doesn't replicate the slope of an ideal burn-down chart. We mad
 * Balance tower cost in relation to profit per enemy
 * Balance mutation mechanic
 
+#### Issues Created.
+* Upgrading tower capability.
+* Add additional levels.
+* Add more content to Encyclopedia.
+* Enhancing Visuals for Towers.
+
 ## Conclusion  
 We made substantial progress this sprint. While we weren't able to achieve everything that we originally had planned, a few features required more work than we originally expected. We managed to complete the sprint without encountering any major technical issues and have gained a better understanding of how to use Git. This had made it much easier to focus on actual development of the game and avoid any setbacks. 
 
