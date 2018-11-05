@@ -1,6 +1,6 @@
 # Adam's Development Log
 
-## Total time: 86.5 hours
+## Total time: 88.5 hours
 
 ### 11/3/18 (4.0 hours):
 Worked on Sprint 2 report.
@@ -8,14 +8,17 @@ Worked on Sprint 2 report.
 ### 11/2/18 (5.6 hours):
 Fixed tower placement issues with isometric design, also fixed iOS bug that was occurring by redesigning enemy-waypoint algorithm. 
 
-### 10/31/18 (1.0 hours):
+### 11/1/18 (1.0 hours):
 tweaked side menu designs a little more. 
 
-### 10/30/18 (4.0 hours):
+### 10/31/18 (4.0 hours):
 Created new designs for the side menu.
 
+### 10/30/18 (2.0 hours):
+Met with Professor Morgan for a productive meeting, exported game to phone, and also put up temporary solution for grabbing towers.
+
 ### 10/29/18 (3.0 hours):
-Finished designing side menu scrolling.
+Finished implementing side menu scrolling.
 
 ### 10/28/18 (9.0 hours):
 Met with group on Discord, began implementing side menu scrolling functionality. 
