@@ -23,18 +23,16 @@ We planned to meet with our project sponsor within the first few days of this sp
 Overall, we got a good amount of our issues done and improved the look and feel of our game significantly. Although, we weren't able to tackle all of the issues that we had originally planned on finishing. Primarily with balancing the gameplay. In order for us to test out and balance the gameplay, we needed to improve some of the gameplay mechanics first. After meeting with our project sponsor, we decided that we needed to rework the mutation mechanic in order to more accurately reflect what he wanted. We also decided to change the look of the game so that the gameplay has an isometric view. We believe that this is a very unique design and will set our game apart from other tower defense games. By adopting this view, the tower placement mechanism also had to be reworked to handle collisions correctly. 
 
 **Involvement**  
-Each team member has continued to show great effort and contributions. We have all continued to show a desire to make a great tower defense game and have done our best to keep the team communication flowing. We were all able to meet with our project sponsor during both of the meetings we had with him this sprint. Hopefully, we can all continue to maintain this amount of effort going into the next sprint. 
+Each team member has continued to show great effort and contributions. We have all continued to show a desire to make a great tower defense game and have done our best to keep consistent communication. We were all able to meet with our project sponsor during both of the meetings we had with him this sprint. Hopefully, we can all continue to maintain this amount of effort going into the next sprint. 
 
 
 ## Problems Encountered 
- 
-We didn't encounter any major technical issues this sprint, however we still encountered some minor issues with Git, mainly with including Game.Unity changes in our commits.
+We didn't encounter any major technical issues this sprint, however we still encountered some minor issues with Git, mainly with including Scene changes in our commits.
 
-#### Game.Unity file
-With Unity, an external editor is required to write/modify scripts. With auto-save on in the editor, changes made in the scripts are automatically tracked by Github. The issue is that the Game.Unity file is only modified inside of Unity and doesn't auto-save, so it needs to be manually saved in order for the changes to be tracked by Git. This has led to multiple occurrences where one of us forgets to save our Game.Unity changes before pushing, which results in errors for the other two when they pull those changes.
+#### Unity Scene Files
+With Unity, an external editor is required to write/modify scripts. With auto-save on in the editor, changes made in the scripts are automatically tracked by Git. The issue is that with Unity specific files, files need to be manually saved in order for the changes to be tracked by Git. This has led to multiple occurrences where one of us forgets to save our changes in the Scenes before pushing, which results in errors for the other two when they pull those changes.
 
 ## Projected Progress  
-
 Since we had to rework more of the features than we originally anticipated, we decided to push back most of the gameplay balancing to the next sprint.  
 
 #### Improve & Finalize Visuals.
