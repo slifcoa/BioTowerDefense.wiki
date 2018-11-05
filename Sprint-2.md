@@ -16,6 +16,9 @@ An added dimension of gameplay will be choosing between three tower types. Each 
 #### Enhancing Visuals
 Since design is more of an iterative process. We plan to improve the visuals of our enemies and towers so that they more accurately reflect their real life representations. We also plan to enhance the design of many other areas of our game, like the main menu, in-game menu, and encyclopedia area. This iteration will serve as a stepping stone to finalizing our designs after this sprint.
 
+#### Reworking Game Mechanics
+We planned to meet with our project sponsor within the first few days of this sprint. We anticipated that we would walk out of the meeting with some new ideas. This meeting changed our understanding of how some of the mechanics should work. This resulted in having to tweak some of the game's core components before moving forward. 
+
 ## Progress Reflection  
 Overall, we got a good amount of our issues done and improved the look and feel of our game significantly. Although, we weren't able to tackle all of the issues that we had originally planned on finishing. Primarily with balancing the gameplay. In order for us to test out and balance the gameplay, we needed to improve some of the gameplay mechanics first. After meeting with our project sponsor, we decided that we needed to rework the mutation mechanic in order to more accurately reflect what he wanted. We also decided to change the look of the game so that the gameplay has an isometric view. We believe that this is a very unique design and will set our game apart from other tower defense games. By adopting this view, the tower placement mechanism also had to be reworked to handle collisions correctly. 
 
