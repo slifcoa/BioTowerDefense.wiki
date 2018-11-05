@@ -32,7 +32,7 @@ With Unity, an external editor is required to write/modify scripts. With auto-sa
 
 ## Projected Progress  
 
-TODO___
+Since we had to rework some more of the features than we originally anticipated, we decided to push back most of the gameplay balancing to the next sprint.  
 
 #### Improve & Finalize Aesthetics.
 
