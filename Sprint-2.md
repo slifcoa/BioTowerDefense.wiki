@@ -41,6 +41,7 @@ When it comes to making mobile games entertaining, impressive graphical designs 
 In order for the game to be great, users must want to play the game repeatedly. The game must be designed so that it is challenging for users, but not so challenging to where they never want to play it again. Every attribute of the game must be fairly evaluated so that users must have to use a solid strategy to advance to the higher levels of the game. 
 
 #### Application Deployment.
+In order to help speed up and improve the efficiency of the balancing process. We plan to Get a build of our game onto the Google Play Store and the iOS app store. Both stores have allow for beta testing, so we will be able to let our friends and family members test out our game before actually publishing it globally. 
 
 ## Burndown Chart  
 TODO___
