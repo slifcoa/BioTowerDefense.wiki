@@ -1,5 +1,7 @@
 # Sean's Development Log  
-## Total Time: 89 hours
+## Total Time: 90 hours
+### 11/8/18 (1 hour):
+Added issues. Researched color theory.
 ### 11/4/18 (5 hours):
 Refactored LoadTowers. Edited Sprint 2 report.
 ### 11/3/18 (2 hours):
