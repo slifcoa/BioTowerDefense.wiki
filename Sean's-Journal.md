@@ -1,5 +1,11 @@
 # Sean's Development Log  
-## Total Time: 90 hours
+## Total Time: 102 hours
+### 11/12/18 (6 hours):
+More color changes all over. Used tetradic color scheme for main menu. Rebuilt main menu selection boxes to be brighter in Paint 3D. Switched all fonts over to Bahnschrift-semibold.
+### 11/11/18 (6 hours):
+Attempted to use Autodesk Inventor for sprite creation. Foregone, for now. Began tweaking UI all over.
+Created tower type images. Changed heart image. De-saturated colors. 
+Added sprint 3 issues. Minor code refactoring.
 ### 11/8/18 (1 hour):
 Added issues. Researched color theory.
 ### 11/4/18 (5 hours):
