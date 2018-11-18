@@ -1,5 +1,7 @@
 # Sean's Development Log  
-## Total Time: 106 hours
+## Total Time: 110 hours
+### 11/17/18 (4 hours):
+Smarter tower targeting. Fixed a few bugs.
 ### 11/12/18 (10 hours):
 More color changes all over. Used tetradic color scheme for main menu. Rebuilt main menu selection boxes to be brighter in Paint 3D. Switched all fonts over to Bahnschrift-semibold.
 Added wave count in UI. Fixed particle bug. Added win conditions.
