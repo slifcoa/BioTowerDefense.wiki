@@ -1,5 +1,7 @@
 # Sean's Development Log  
-## Total Time: 110 hours
+## Total Time: 118 hours
+### 11/17/19 (8 hours):
+Even smarter targeting. Implemented laser form and function. Began bomb tower explosion visual. 
 ### 11/17/18 (4 hours):
 Smarter tower targeting. Fixed a few bugs.
 ### 11/12/18 (10 hours):
