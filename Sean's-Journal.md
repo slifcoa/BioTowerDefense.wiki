@@ -1,6 +1,8 @@
 # Sean's Development Log  
-## Total Time: 118 hours
-### 11/17/19 (8 hours):
+## Total Time: 125 hours
+### 11/19/18 (7 hours):
+Remade lung & heart map. Set up heart waypoints + poly collider path.
+### 11/18/18 (8 hours):
 Even smarter targeting. Implemented laser form and function. Began bomb tower explosion visual. 
 ### 11/17/18 (4 hours):
 Smarter tower targeting. Fixed a few bugs.
