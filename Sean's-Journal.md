@@ -1,5 +1,11 @@
 # Sean's Development Log  
-## Total Time: 125 hours
+## Total Time: 137 hours
+### 11/21/18 (7 hours):
+Continued messing with ellipse rotation + squish... then realized rotation is not necessary to accurately depict the isometric view and learned that it is best to make as few assumptions as possible, especially those of a graphical nature! 
+Tower targeting and detection visualization? Successfully elliptical. Why make a 3D game when you can pretend to?
+### 11/20/18 (5 hours):
+Lung waypoints + poly collider. Began squishing circular tower detection radius line to conform to isometric view. 
+Also began including ellipse rotation in the draw & collision detection algorithms...
 ### 11/19/18 (7 hours):
 Remade lung & heart map. Set up heart waypoints + poly collider path.
 ### 11/18/18 (8 hours):
