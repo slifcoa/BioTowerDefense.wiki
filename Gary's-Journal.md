@@ -1,18 +1,18 @@
 # Gary's Development Log
 
-## Total Time: 68 hours
+## Total Time: 94 hours
 
-### 11/26/2018 (X hours):
-x
+### 11/26/2018 (3 hours):
+Finalized presentation, poster, and did some touchups on the game (git troubles extended this time).
 
-### 11/25/2018 (X hours):
-x
+### 11/25/2018 (12 hours):
+Grinding out the lab, misc. features, ui touchups, etc. Worked on poster, powerpoint, and a little bit of the report (little).
 
-### 11/24/2018 (X hours):
-x
+### 11/24/2018 (8 hours):
+Worked on the project, set up basics for the lab, reworked some ui stuff. Set up github wiki report & presentation link.
 
-### 11/23/2018 (X hours):
-x
+### 11/23/2018 (3 hours):
+Misc. work on the project, I can't really remember how much I worked on it or what I did O____O
 
 ### 11/3/2018 (4 hours):
 Worked on the Sprint 2 pres, added AOE visuals, etc. 
