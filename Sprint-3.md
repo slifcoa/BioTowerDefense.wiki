@@ -16,7 +16,7 @@ Replace the placeholder / demo visuals with finalized, polished and balanced vis
 #### Game UI abilities
 Create a button to start the next wave (with a break between each wave), create a button to choose the speed of the game, and overhaul the in-game pause menu visually and mechanically.
 
-## Progress Reflection  (Adam's Working On)
+## Progress Reflection 
 
 
 **Involvement**  
