@@ -55,4 +55,4 @@ This is the best sprint we have had in terms of consistency. We've learned over 
 
 
 ## Conclusion  
-Every sprint we continue to perform better. We maintained a great level of consistency and will do our best to set the bar even higher for the final sprint. We made significant progress, especially visually with our application and will be able to spend the majority of our time in the next sprint focusing on balancing the gameplay. 
+Every sprint we continue to perform better. We maintained a great level of consistency and will do our best to set the bar even higher for the final sprint. We made significant progress, especially visually with our application. We will be able to spend the majority of our time in the next sprint focusing on balancing the gameplay. 
