@@ -43,4 +43,9 @@ _Figure 1.  Sprint 3 burndown chart_
 
 This is the best sprint we have had in terms of consistency. We've learned over the course if the semester how important it is to maintain a consistent level of production. As you can see, most issues were tackled in groupings. Typically each of us would take on a couple of issues at a time that were similar to one another so we were able to close them out simultaneously. 
 
+#### Issues moved to final sprint
+* Application Deployment
+* Balancing, balancing, and more balancing.
+
+
 ## Conclusion  
