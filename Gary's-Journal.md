@@ -2,11 +2,11 @@
 
 ## Total Time: 94 hours
 
-### 11/26/2018 (3 hours):
-Finalized presentation, poster, and did some touchups on the game (git troubles extended this time).
+### 11/26/2018 (4 hours):
+Finalized presentation (final tweaks, gameplay demo), poster, and did some touchups on the game (git troubles extended this time).
 
 ### 11/25/2018 (12 hours):
-Grinding out the lab, misc. features, ui touchups, etc. Worked on poster, powerpoint, and a little bit of the report (little).
+Grinding out the lab, misc. features, ui touchups, etc. Worked on poster, powerpoint (gifs, content), and a little bit of the report (little).
 
 ### 11/24/2018 (8 hours):
 Worked on the project, set up basics for the lab, reworked some ui stuff. Set up github wiki report & presentation link.
