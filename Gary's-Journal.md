@@ -2,6 +2,9 @@
 
 ## Total Time: 68 hours
 
+### 11/26/2018 (X hours):
+x
+
 ### 11/25/2018 (X hours):
 x
 
