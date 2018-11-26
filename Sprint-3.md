@@ -34,7 +34,12 @@ At some point, the folder that contains all of our scenes was duplicated and nes
 
 ## Projected Progress  
 
-For the final sprint, aside from refining minor details of the visuals and potentially some of the audio. We will spend most of the time balancing out the gameplay and making sure our application will run successfully on Android devices. 
+For the final sprint, aside from refining minor details of the visuals and potentially some of the audio. We will spend most of the time balancing out the gameplay. Several features that are still undergoing the balancing process are: 
+* Tower Fire Rates
+* Enemy Speed (1x, 2x, 3x)
+* Currency System
+* Mutation Rates
+
 
 ## Burndown Chart  
 
