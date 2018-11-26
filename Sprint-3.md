@@ -20,10 +20,10 @@ Create a button to start the next wave (with a break between each wave), create 
 Redesign the visual layout of the lab and add content to it. 
 
 ## Progress Reflection 
-
+Overall, we made substantial progress this sprint and were able to achieve much of what we had originally planned to accomplish. Much of this sprint involved intensive graphic design skills as we overhauled almost all of the visuals within our game. We were able to maintain a consistent pace of production throughout this sprint and solved several issues each week. 
 
 **Involvement**  
-
+Again, all three members continued to show a lot of enthusiasm for the project and were able to communicate effectively. We all contributed a significant amount of work and helped each other with our work by critiquing each other. Each member has shown a great ability to listen to constructive criticism and learn from it. 
 
 
 ## Problems Encountered
