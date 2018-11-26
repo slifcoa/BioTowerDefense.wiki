@@ -35,6 +35,7 @@ What are some things we'll need to tidy up after our sprint 3 presentation?
 
 ## Burndown Chart  
 
+![](![Screen Shot 2018-11-25 at 11.52.13 PM.png](https://images.zenhubusercontent.com/5b8450715f092e1fc804d70f/2853d196-c9dc-433c-ac90-f01bec51a6d9))
 _Figure 1.  Sprint 3 burndown chart_  
 
 
