@@ -8,7 +8,7 @@ The overall goal of Sprint 3 was to finish up the remaining features and get the
 Finalize the paths to be wider, and more intelligent in terms of route and areas where the towers can be placed. Slight visual overhauls done as well.
 
 #### Level Distinction
-Create multiple levels, each with a different organ and route. Expand paths from the previous iterations to take up more space in the game.
+Create multiple levels, each with a different organ and route.
 
 #### Visual polish / finalize
 Replace the placeholder / demo visuals with finalized, polished and balanced visuals.
