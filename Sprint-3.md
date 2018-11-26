@@ -47,7 +47,7 @@ We will also continue to prep our application for deployment. In order to do thi
 ![Screen Shot 2018-11-25 at 11.52.13 PM.png](https://images.zenhubusercontent.com/5b8450715f092e1fc804d70f/2853d196-c9dc-433c-ac90-f01bec51a6d9)
 _Figure 1.  Sprint 3 burndown chart_  
 
-This is the best sprint we have had in terms of consistency. We've learned over the course of the semester how important it is to maintain a consistent level of production. As you can see, most issues were tackled in groupings. Typically each of us would take on a couple of issues at a time that were similar to one another so we were able to close them out simultaneously. 
+This is the best sprint we have had in terms of consistency. We've learned over the course of the semester how important it is to maintain a consistent level of production. As you can see, most issues were tackled in groupings. Typically, each of us would take on a couple of issues at a time that were similar to one another so we were able to close them out simultaneously. 
 
 #### Issues moved to final sprint
 * Application Deployment
