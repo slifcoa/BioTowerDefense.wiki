@@ -34,7 +34,7 @@ At some point, the folder that contains all of our scenes was duplicated and nes
 
 ## Projected Progress  
 
-What are some things we'll need to tidy up after our sprint 3 presentation?
+For the final sprint, aside from refining minor details of the visuals and potentially some of the audio. We will spend most of the time balancing out the gameplay and making sure our application will run successfully on Android devices. 
 
 ## Burndown Chart  
 
