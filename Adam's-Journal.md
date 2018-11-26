@@ -6,7 +6,7 @@
 Dealt with git issues, worked on Wiki report, redesigned side menu tower, & added tower nick names. 
 
 ### 11/24/18 (8.0 hours):
-Finished redesigning all designs in paint 3d. 
+Finished redesigning all designs in paint 3d. Takes awhile because I have to use my super old Windows PC and email designs over to mac to import into game.
 
 ### 11/21/18 (2.0 hours):
 Began redesigning all designs i created into paint 3d.
