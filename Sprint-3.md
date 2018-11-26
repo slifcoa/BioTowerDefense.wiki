@@ -26,7 +26,7 @@ Create a button to start the next wave (with a break between each wave), create 
 ## Problems Encountered
 During this sprint, we didn't experience any issues that took a drastic amount of time to fix. There were occasional merge conflicts that we had to deal with in Git, but none of them were so critical that they required all of us to meet up. The biggest issue that occurred was one we noticed on the last day of the sprint, however it may have been lingering in our directory for longer than that.    
 
-#### Duplicate Scene Folders
+#### Duplicated Scene Folders
 At some point, the folder that contains all of our scenes was duplicated and nested into another folder. We never noticed this until we tried to build a standalone version of our game as a Desktop application. The executable was using the duplicated scene folder instead of the updated one that we are working on. This led to future problems when pushing changes in Git. The build settings in some of our Unity programs were using the duplicated outdated scenes instead of the updated ones, making us question the current state of our sprint3 branch.
 
 ## Projected Progress  
