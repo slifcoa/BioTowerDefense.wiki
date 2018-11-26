@@ -40,7 +40,7 @@ For the final sprint, aside from refining minor details of the visuals and poten
 * Currency System
 * Mutation Rates
 
-We will also be prepping our application for deployment. In order to do this, we need to clean up some of the code and delete any unnecessary image/audio files in our projects directory.
+We will also continue to prep our application for deployment. In order to do this, we need to clean up some of the code and delete any unnecessary image/audio files in our projects directory.
 
 ## Burndown Chart  
 
