@@ -2,6 +2,15 @@
 
 ## Total Time: 68 hours
 
+### 11/25/2018 (X hours):
+x
+
+### 11/24/2018 (X hours):
+x
+
+### 11/23/2018 (X hours):
+x
+
 ### 11/3/2018 (4 hours):
 Worked on the Sprint 2 pres, added AOE visuals, etc. 
 
