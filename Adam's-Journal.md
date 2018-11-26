@@ -1,8 +1,29 @@
 # Adam's Development Log
 
-## Total time: 88.5 hours
+## Total time: 117.5 hours
 
-### 11/3/18 (4.0 hours):
+### 11/25/18 (8.0 hours):
+Dealt with git issues, worked on Wiki report, redesigned side menu tower, & added tower nick names. 
+
+### 11/24/18 (8.0 hours):
+Finished redesigning all designs in paint 3d. 
+
+### 11/21/18 (2.0 hours):
+Began redesigning all designs i created into paint 3d.
+
+### 11/15/18 (3.0 hours):
+Redesigned pause menu to be more consistent with the rest of our UI.
+
+### 11/14/18 (2.0 hours):
+Designed first iteration of Lung level.
+
+### 11/13/18 (5.0 hours):
+Implemented basic in game pausing, speed up functionality, and pausing between waves. 
+
+### 11/5/18 (1.0 hours):
+Prepped for in class presentation.
+
+### 11/4/18 (4.0 hours):
 Worked on Sprint 2 report.
 
 ### 11/2/18 (5.6 hours):
