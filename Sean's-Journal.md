@@ -1,5 +1,9 @@
 # Sean's Development Log  
-## Total Time: 137 hours
+## Total Time: 155 hours
+### 11/25/18 (10 hours):
+Balancing & fixes. Art revision. Game mechanic concept reflection. Sprint 3 preparation and finished poster.
+### 11/24/18 (8 hours):
+Added ammo refill button. Balancing & art revision. Added content to poster.
 ### 11/21/18 (7 hours):
 Continued messing with ellipse rotation + squish... then realized rotation is not necessary to accurately depict the isometric view and learned that it is best to make as few assumptions as possible, especially those of a graphical nature! 
 Tower targeting and detection visualization? Successfully elliptical. Why make a 3D game when you can pretend to?
