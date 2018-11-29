@@ -1,5 +1,7 @@
 # Sean's Development Log  
-## Total Time: 155 hours
+## Total Time: 158 hours
+### 11/29/18 (3 hours):
+Bug fixing & UI tweaks.
 ### 11/25/18 (10 hours):
 Balancing & fixes. Art revision. Game mechanic concept reflection. Sprint 3 preparation and finished poster.
 ### 11/24/18 (8 hours):
