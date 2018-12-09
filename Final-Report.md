@@ -16,7 +16,9 @@ Each teammate highlighted the amount of work they put into our final product by 
 
 In order to fulfill the specs that our project sponsors wanted, we set up meetings with our sponsor at the beginning of every sprint to ensure that the game mechanics were operating how he wanted them to.
 
-* **3.09.** Ensure realistic quantitative estimates of cost, scheduling, personnel, quality and outcomes on any project on which they work or propose to work and provide an uncertainty assessment of these estimates.  
+* **3.09.** Ensure realistic quantitative estimates of cost, scheduling, personnel, quality and outcomes on any project on which they work or propose to work and provide an uncertainty assessment of these estimates. 
+
+When each sprint was set up, we added additional estimate costs next to each issue. These estimate's would provide us with an idea of how long it will take to complete each issue and helped us understand how much each of us could individually complete in one sprint. 
 
 * **3.10.** Ensure adequate testing, debugging, and review of software and related documents on which they work.
 
@@ -29,6 +31,7 @@ When reviewing each others work, Slack was very useful. After a teammate pushed 
 
 * **7.05.** Give a fair hearing to the opinions, concerns, or complaints of a colleague. 
  
+Voicing opinions on certain features and design changes was very frequent for our team. Each of us responded very well to each others opinions and remained objective when viewing the opinions of each other. 
 
 **Principle 8: Self**  
 * **8.02.** Improve their ability to create safe, reliable, and useful quality software at reasonable cost and within a reasonable time.  
