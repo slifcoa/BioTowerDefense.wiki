@@ -36,6 +36,9 @@ Voicing opinions on certain features and design changes was very frequent for ou
 **Principle 8: Self**  
 * **8.02.** Improve their ability to create safe, reliable, and useful quality software at reasonable cost and within a reasonable time.  
 
+
 * **8.04.** Improve their understanding of the software and related documents on which they work and of the environment in which they will be used.  
+
+During the feasibility portion of the project, each of us spent a considerable amount of time getting used to the Unity game engine and becoming more proficient using Git. This allowed us to begin development as soon as the first sprint began.
 ## Teamwork Reflection
 ## Conclusions
