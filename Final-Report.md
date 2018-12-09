@@ -6,22 +6,22 @@ Microbio TD is a game that depicts the battle between bacteria and antibiotics u
 ## Software Engineering Code of Ethics and Professional Practice
 As per [IEEE/CS-ACM Software Engineering Code of Ethics](https://www.computer.org/web/education/code-of-ethics)  
   
-**Public**  
+**Principle 1: Public**  
 * **1.01.** Accept full responsibility for their own work  
 
-**Product**  
+**Principle 3: Product**  
 * **3.07.** Strive to fully understand the specifications for software on which they work.  
 
 * **3.09.** Ensure realistic quantitative estimates of cost, scheduling, personnel, quality and outcomes on any project on which they work or propose to work and provide an uncertainty assessment of these estimates.  
 
 * **3.10.** Ensure adequate testing, debugging, and review of software and related documents on which they work.  
 
-**Colleagues**  
+**Principles 7: Colleagues**  
 * **7.04.** Review the work of others in an objective, candid, and properly-documented way.
 
 * **7.05.** Give a fair hearing to the opinions, concerns, or complaints of a colleague.  
 
-**Self**  
+**Principle 8: Self**  
 * **8.02.** Improve their ability to create safe, reliable, and useful quality software at reasonable cost and within a reasonable time.  
 
 * **8.04.** Improve their understanding of the software and related documents on which they work and of the environment in which they will be used.  
