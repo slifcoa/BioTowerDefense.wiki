@@ -12,6 +12,7 @@
 * [Sprint 3](https://github.com/slifcoa/BioTowerDefense/wiki/Sprint-3)
 * [Sprint 3 Presentation](https://docs.google.com/presentation/d/11Fs8uugkKWRDfx8yW8VqAYjl6dRbzUOF-T5lvAzw6Tg/edit?usp=sharing)
 * [Lightning Slides](https://1drv.ms/p/s!AsRAwtg_-lHElSAeuo3yFArjp1Em)
+* [Final Report](https://github.com/slifcoa/BioTowerDefense/wiki/Final-Report)
 
 **Journals**
 * [Sean's Journal](https://github.com/slifcoa/BioTowerDefense/wiki/Sean's-Journal)
