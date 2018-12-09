@@ -9,6 +9,8 @@ As per [IEEE/CS-ACM Software Engineering Code of Ethics](https://www.computer.or
 **Principle 1: Public**  
 * **1.01.** Accept full responsibility for their own work  
 
+Each teammate highlighted the amount of work they put into our final product by recording their individual work in a journal. Another way to track the amount of code that each teammate put into the software is by looking at the Contributors section in the Insights tab.
+
 **Principle 3: Product**  
 * **3.07.** Strive to fully understand the specifications for software on which they work.  
 
