@@ -36,6 +36,7 @@ Voicing opinions on certain features and design changes was very frequent for ou
 **Principle 8: Self**  
 * **8.02.** Improve their ability to create safe, reliable, and useful quality software at reasonable cost and within a reasonable time.  
 
+Following the Agile Development style ensured that we would be able to develop new features at a steady pace. Setting up sprints gave us a self-imposed deadline that we always attempted to meet.
 
 * **8.04.** Improve their understanding of the software and related documents on which they work and of the environment in which they will be used.  
 
