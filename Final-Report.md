@@ -25,6 +25,7 @@ Our team made a habit of reviewing one another's work. Whether it was code or do
 **Principles 7: Colleagues**  
 * **7.04.** Review the work of others in an objective, candid, and properly-documented way.
 
+When reviewing each others work, Slack was very useful. After a teammate pushed changes, the others would pull and begin evaluating to make sure the additions were well designed. When making design changes to a sprite, Slack was used to send screenshots of those design changes to get approval from the other two before adding.
 
 * **7.05.** Give a fair hearing to the opinions, concerns, or complaints of a colleague.  
 
