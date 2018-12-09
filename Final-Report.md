@@ -18,10 +18,13 @@ In order to fulfill the specs that our project sponsors wanted, we set up meetin
 
 * **3.09.** Ensure realistic quantitative estimates of cost, scheduling, personnel, quality and outcomes on any project on which they work or propose to work and provide an uncertainty assessment of these estimates.  
 
-* **3.10.** Ensure adequate testing, debugging, and review of software and related documents on which they work.  
+* **3.10.** Ensure adequate testing, debugging, and review of software and related documents on which they work.
+
+Our team made a habit of reviewing one another's work. Whether it was code or documentation, we understand the positive effects that peer reviewing can have on the quality of the product.  
 
 **Principles 7: Colleagues**  
 * **7.04.** Review the work of others in an objective, candid, and properly-documented way.
+
 
 * **7.05.** Give a fair hearing to the opinions, concerns, or complaints of a colleague.  
 
