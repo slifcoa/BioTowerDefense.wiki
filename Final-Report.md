@@ -5,7 +5,18 @@ Microbio TD is a game that depicts the battle between bacteria and antibiotics u
 Many people have a misconception about the proper use of antibiotics. They often think that using the same antibiotic to cure a bacterial infection doesn't have any underlying consequences. Microbio TD is a game aimed to raise awareness to our users about the potential consequences of antibiotic misuse. In order to successfully beat the game, users must utilize a variety of different antibiotic towers and strategically place them where they will be most effective. They need to use this strategy because of the real life effects of _Antibiotic Resistance_, which is when bacteria develop the ability to become resistant to a particular bacteria that they were once sensitive to. To emulate this, We implemented a mutation algorithm that is the core component to the gameplay. As users place a certain type of tower, the bacteria's mutational chances grow more and more likely for that antibiotic. Each bacteria spawned in the game has the capability to become mutated every time they are damaged. This reflects the real-time consequences that antibiotic overuse can have when trying to fight off bacteria. In order to progress into deeper waves of the game, users must understand that there is a certain hierarchy to follow when purchasing towers and placing them along the path. Of course, there's more educational aspects to the game that we can't teach by just playing the game itself, so we invented "The Lab". The Lab is an area where users can go to learn more about each individual antibiotic, bacterium, & other educational aspects such as the Mutation Mechanic. In order to promote users to use this feature, We incentivized this by making all individual artifacts locked initially. The only way for users to unlock them is by clicking on a dropped logbook in the game itself. We believe that this technique will motivate users to learn more about each individual item and therefore boost their overall knowledge about the relationship between antibiotics and bacteria. 
  
 ## MicroBio Tower Defense
-
+### Gameplay
+#### Mutation Mechanic
+#### Tower Types
+### Graphics
+#### Original 2D View (Maybe Include This?)
+#### Isometric View (Microsoft Paint 3D)
+### Educational Value
+#### The Lab
+#### Optimal Strategy
+### Deployment
+#### Beta Version on Android
+#### Potential for iOS & PC
 ### Areas Of Technical Growth
 #### Gary
 #### Sean
