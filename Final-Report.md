@@ -3,9 +3,13 @@ Microbio TD is a game that depicts the battle between bacteria and antibiotics u
 
 ## Introduction
 Many people do not know or realize the significance of the consequences of using antibiotics improperly. We may assume that since an antibiotic worked once it will continue to do so, or that there’s no need to take the full prescription once our symptoms clear up. Microbio TD aims to show players that notions like these have consequences in the game as they do in life. Namely, the consequence of antibiotic resistance – mutant super-bacteria that has developed beyond our capacity to manage it.  
+
 Users’ main concern, other than not letting enemy bacteria reach the organ, is keeping the mutation chances for those bacteria as low as possible. This means users deploying a diversity of antibiotic types, or towers, in their most effective positions and at the appropriate time without over or underusing them.  
+
 To emulate this, we implemented a mutation algorithm that is the core component to the gameplay. All bacteria spawns without any antibiotic resistance. Each time the user places or refills a tower, each bacteria's chance to mutate when hit by a projectile grows more and more likely for that antibiotic type. This reflects the real-time consequences that antibiotic overuse can have when trying to fight off bacteria. In order to progress into deeper waves of the game, users must understand that there is a certain hierarchy to follow when purchasing towers and placing them along the path.  
+
 Of course, there are more specific details to microbiology that would convolute and overcomplicate the gameplay if implemented, so we invented "The Lab". The Lab is an area where users can go to learn more about each individual antibiotic, bacterium, and other educational aspects such as the mutation mechanic. In order to encourage users to use this feature and add a layer of progression to the game, all individual artifacts are initially locked. The only way for users to unlock them is by clicking on a dropped logbook in the game itself. We believe that this technique will motivate users to learn more about each individual item and therefore boost their overall knowledge about the relationship between antibiotics and bacteria.  
+
 As found in gameplay and extended in The Lab, we believe that this technique of encasing the educational aspect within a game paradigm works in synthesis, creating a more compelling and substantive gameplay experience. Though for this synthesis to be achieved, the quality of gameplay must come first.  
 
  
