@@ -28,7 +28,8 @@ As found in gameplay and extended in The Lab, we believe that the method of enca
 #### Potential for iOS & PC
 ### Areas Of Technical Growth
 #### Gary
-#### Sean
+#### Sean  
+
 #### Adam
 ## Software Engineering Code of Ethics and Professional Practice
 As per [IEEE/CS-ACM Software Engineering Code of Ethics](https://www.computer.org/web/education/code-of-ethics)  
@@ -49,27 +50,31 @@ When each sprint was set up, we added additional estimate costs next to each iss
 
 * **3.10.** Ensure adequate testing, debugging, and review of software and related documents on which they work.
 
-Our team made a habit of reviewing one another's work. Whether it was code or documentation, we understand the positive effects that peer reviewing can have on the quality of the product.  
+Our team made a habit of reviewing one another's work. Whether it was code or documentation, we recognized the positive effects that peer review can have on the quality of the product.  
 
 **Principles 7: Colleagues**  
 * **7.04.** Review the work of others in an objective, candid, and properly-documented way.
 
-When reviewing each others work, Slack was very useful. After a teammate pushed changes, the others would pull and begin evaluating to make sure the additions were well designed. When making design changes to a sprite, Slack was used to send screenshots of those design changes to get approval from the other two before adding.
+When reviewing each others work, Slack was very useful. After a teammate pushed changes, the others would pull and begin evaluating to make sure the additions were of an acceptable design standard consistent with the theme. When making design changes to a sprite, Slack was used to send screenshots of those design changes to get approval from the other two before adding.
 
 * **7.05.** Give a fair hearing to the opinions, concerns, or complaints of a colleague. 
  
-Voicing opinions on certain features and design changes was very frequent for our team. Each of us responded very well to each others opinions and remained objective when viewing the opinions of each other. 
+Voicing opinions on certain features and design changes happened very frequently for our team. Each of us responded carefully to each others opinions or ideas and remained objective when viewing the opinions of each other. 
 
 **Principle 8: Self**  
 * **8.02.** Improve their ability to create safe, reliable, and useful quality software at reasonable cost and within a reasonable time.  
 
-Following the Agile Development style ensured that we would be able to develop new features at a steady pace. Setting up sprints gave us a self-imposed deadline that we always attempted to meet.
+Following the Agile Development style ensured that we would be able to develop new features at a steady pace. Setting up sprints gave us a self-imposed deadline that we always met with close approximation.
 
 * **8.04.** Improve their understanding of the software and related documents on which they work and of the environment in which they will be used.  
 
 During the feasibility portion of the project, each of us spent a considerable amount of time getting used to the Unity game engine and becoming more proficient using Git. This allowed us to begin development as soon as the first sprint began.
 ## Teamwork Reflection
-Slack, Discord, and some good old-fashioned face-to-face communication were the mediums we used to boost our camaraderie with one another. We had meetings with our project sponsor at the beginning of every sprint to ensure that we were implementing the ideas that he had envisioned. Slack was the primary communication tool that we used. It was very convenient for each of us as we were able to download it onto our phones so we can respond to each others comments whenever we had the time to. It was also very easy to share images and videos on Slack, so if any of us had questions regarding visual designs it was very easy to understand what they were trying to describe. Discord was another effective communication tool that allowed us to actually talk with one another in real-time. We had one Discord session for each sprint, typically towards the end of each one. It was a very effective tool to use when we were all working on the project at the same time. Zenhub was another collaboration tool that allowed us to utilize our time effectively. Creating accurate issues and setting up sprints early was essential to maximizing our development efforts. Looking back on the semester, our team delegated work efficiently and everyone put forth an impressive amount of effort into the project. Having teammates that show a mutual amount of enthusiasm into the project makes developing that much more exciting and definitely helped motivate all of us to make a great end product.
+Slack, Discord, and some good, old-fashioned face-to-face communication were the mediums we used to maintain regular communication and boost our camaraderie. We had meetings and exchanged emails with our project sponsor to dynamically adapt the requirements as new questions revealed themselves.  
+
+Slack was the primary communication tool that we used. It was very convenient for each of us as we were able to download it onto our phones and respond to questions and comments whenever we had the time to. It was also very easy to share images and videos on Slack, so if any of us had questions regarding visual designs it was very easy to understand what they were trying to describe. Discord was another effective communication tool that allowed us to talk with one another in real-time. We had one Discord session for each sprint, typically towards the end of each one. It was a very effective tool to use when we were all working on the project at the same time.  
+
+Zenhub was another collaboration tool that allowed us to track and manage our progress. Creating accurate issues and setting up sprints early was essential to creating well-defined, segmentable goals of minimal overlap. Though our communication was regular enough  Looking back on the semester, our team delegated work efficiently and everyone put forth an impressive amount of effort into the project. Having teammates that show a mutual amount of enthusiasm into the project makes developing that much more exciting and definitely helped motivate all of us to make a great end product.
 
 ## Conclusions
 By the end of the semester, we were able to accomplish designing a Tower Defense game that centers around the principles of Microbiology. At project day, it felt rewarding to hear so many people instantly recognize that this was a Tower Defense game. We were able to overcome the learning curve that new technologies such as C# and Unity presented and excel in the developmental aspect of the project. A game is either playable or it isn't, and even if it is, that does not guarantee it will be fun. This pressure to create a cohesive and entertaining experience meant that no feature could be left behind or glossed over. We have put a great deal of effort and care into the game and the responses we have received have help assure that this effort shines through in our results.
