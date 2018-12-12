@@ -13,9 +13,9 @@ Of course, there are more specific details to microbiology that would convolute 
 As found in gameplay and extended in The Lab, we believe that the method of encasing the educational aspect within a game paradigm works in synthesis, creating a more compelling and substantive gameplay experience. Though for this synthesis to be achieved, the quality of gameplay must come first.  
 
  
-## MicroBio Tower Defense
-### Gameplay
-#### Mutation Mechanic  
+# MicroBio Tower Defense
+## Gameplay
+### Mutation Mechanic  
 The mutation mechanic is the center piece of the game and to our knowledge a unique feature in the tower defense genre. Though bacteria mutation happens very infrequently in real-life, this feature provided a compelling opportunity for dynamic gameplay and was consequently brought further into the forefront of the game with each iteration. 
 The goal of the mutation mechanic was to directly and dynamically reflect the consequences of the player’s decisions to use an antibiotic. This meant that bacteria would have the chance to mutate each time it’s hit by a projectile. The player’s decision is then a multilayered problem:  
 * Which antibiotic type to choose from
@@ -26,30 +26,31 @@ Where to place a tower depends partially upon what type of tower it is. Each of 
 
 Towers have ammo and are unable to shoot once empty. This mechanic displaces the user’s commitment to placing a tower over time. Since each refill will increase mutation chances, a refill is analogous to taking another dose of the antibiotic. This creates a new opportunity for player error, and thus a new opportunity for success. A player can choose to refill a tower when it’s needed, and will suffer the consequences of refilling a tower when it’s not needed.  
 
-#### Bacteria/Antibiotic Relationships  
+### Bacteria/Antibiotic Relationships  
 One aspect of the gameplay that adheres closely to real-life is in the damage relationships between the four bacteria and seven antibiotics.  
 
 ![table](https://user-images.githubusercontent.com/22190742/49840368-159cb480-fd81-11e8-99f1-1dad9910fc5a.PNG)
 
-#### Tower Types
-### Graphics
-#### Original 2D View (Maybe Include This?) If at all, briefly. 
-#### Isometric View (Microsoft Paint 3D)
-### Educational Value // This is talked about throughout the report, maybe just have a section for The Lab by itself.
-#### The Lab
-#### Optimal Strategy
-### Deployment
-#### Beta Version on Android
+
+## Graphics
+### Original 2D View (Maybe Include This?) If at all, briefly. 
+### Isometric View (Microsoft Paint 3D)
+## Educational Value // This is talked about throughout the report, maybe just have a section for The Lab by itself.
+### The Lab
+### Optimal Strategy
+## Deployment
+### Beta Version on Android
 Towards the end of the semester, we were able to publish our application onto the Google Play Store. Right now, it is only a beta version, with several users. With most of those users being our friends, family, and several high school students that attended project day. We’re becoming more familiar with managing our application on the play store and updating it is becoming more routine. 
 
 ![Microbio TD on Google Play Store](https://user-images.githubusercontent.com/23244484/49841655-5ea33780-fd86-11e8-9dfb-f138c50bc6a8.png)
 
-#### Potential for iOS & PC
-### Areas Of Technical Growth
-#### Gary
-#### Sean  
+### Potential for iOS & PC
+## Areas Of Technical Growth
+### Gary
 
-#### Adam
+### Sean  
+
+### Adam
 Prior to this semester, I had never developed in C#, nor did I have any experience using the Unity platform to develop games. The most relevant experience I had in game development was in the introduction level computer science courses, where I was tasked with designing a Minesweeper and Chess game using Java and the Swing components for the GUI. So initially, the learning curve in this aspect was going to be steep, but I was very interested to learn as much as I could about it. 
 
 It was interesting to see how much Unity was capable of. Unity can handle most of the physics involved with collisions between game objects and can also handle the input controls. On our end, in order to manipulate certain inputs, like when a user clicks on a tower, all we had to do is override the OnMouseDown function that’s built into Unity. 
