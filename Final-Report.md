@@ -46,7 +46,8 @@ Towards the end of the semester, we were able to publish our application onto th
 
 ![Microbio TD on Google Play Store](https://user-images.githubusercontent.com/23244484/49841655-5ea33780-fd86-11e8-9dfb-f138c50bc6a8.png)
 
-### Potential for iOS & PC
+### Potential for iOS, Mac, & PC
+One of the biggest benefits of developing in Unity is that it provides the ability to export a game to several platforms without modifying any of the code. Each Unity project has a built in asset file for Project Settings. These settings are used to store any of the platform specific build options needed for deployment. This makes it very easy for us as developers to switch between platforms. With this capability, we have the potential to deploy this game to iOS, Mac, & PC. 
 ## Areas Of Technical Growth
 ### Gary
 
