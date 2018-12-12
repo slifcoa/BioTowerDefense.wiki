@@ -15,7 +15,18 @@ As found in gameplay and extended in The Lab, we believe that the method of enca
  
 ## MicroBio Tower Defense
 ### Gameplay
-#### Mutation Mechanic
+#### Mutation Mechanic  
+The mutation mechanic is the center piece of the game and to our knowledge a unique feature in the tower defense genre. Though bacteria mutation happens very infrequently in real-life, this feature provided a compelling opportunity for dynamic gameplay and was consequently brought further into the forefront of the game with each iteration. 
+The goal of the mutation mechanic was to directly and dynamically reflect the consequences of the player’s decisions to use an antibiotic. This meant that bacteria would have the chance to mutate each time it’s hit by a projectile. The player’s decision is then a multilayered problem:  
+* Which antibiotic type to choose from
+* Where to place it
+* When to refill it
+
+Where to place a tower depends partially upon what type of tower it is. Each of the first five antibiotic types is progressively more potent than the previous ones. They all afflict the same amount of damage, though if a bacterium has mutated resistance against the least potent antibiotic then that tower will be useless against that particular bacterium, though a tower of higher potency will be effective. (Unless the bacterium mutates against it, too). Thus, the ideal strategy is to sequence tower placement such that bacteria are exposed to increasingly more potent towers the further they get down the path, with the assumption that some bacteria will mutate along the way.  
+
+Towers have ammo and are unable to shoot once empty. This mechanic displaces the user’s commitment to placing a tower over time. Since each refill will increase mutation chances, a refill is analogous to taking another dose of the antibiotic. This creates a new opportunity for player error, and thus a new opportunity for success. A player can choose to refill a tower when it’s needed, and will suffer the consequences of refilling a tower when it’s not needed.  
+
+
 #### Tower Types
 ### Graphics
 #### Original 2D View (Maybe Include This?)
