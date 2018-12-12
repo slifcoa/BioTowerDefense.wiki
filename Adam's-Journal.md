@@ -1,12 +1,33 @@
 # Adam's Development Log
 
-## Total time: 119.5 hours
+## Total time: 144.5 hours
 
-### 11/25/18 (8.0 hours):
-Dealt with git issues, worked on Wiki report, redesigned side menu tower, & added tower nick names. 
+### 12/12/18 (3.0 hours):
+Polished final report and prepped for final presentation.
 
-### 11/24/18 (8.0 hours):
-Finished redesigning all designs in paint 3d. Takes awhile because I have to use my super old Windows PC and email designs over to mac to import into game.
+### 12/11/18 (2.5 hours):
+Finished up the Final Report
+
+### 12/10/18 (3.0 hours):
+My friend criticized the tower selecting process, so I added auto-snapping feature instead of studying for some of my finals.
+
+### 12/10/18 (2.0 hours):
+Worked on the final report some more.
+
+### 12/9/18 (4.0 hours):
+Cranked out a good portion of Final report, also took care of some of the other final deliverables
+
+### 12/8/18 (1.0 hours):
+More Play Store updating stuff, began setting up final report.
+
+### 12/6/18 (3.0 hours):
+Designed a basic Tower Overlay Screen
+
+### 12/6/18 (2.5 hours):
+Project day and setup.
+
+### 12/5/18 (4.0 hours):
+Met with Professor Morgan to go over the most recent iteration of the game. Also dealt with publishing the game to the Google Play Store, designing loading screen. 
 
 ### 11/26/18 (2.0 hours):
 Prepped for presentation
