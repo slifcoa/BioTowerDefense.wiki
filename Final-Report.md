@@ -49,7 +49,7 @@ _Figure 3. Displaying Pneumoniae Information in The Lab_
 Towards the end of the semester, we were able to publish our application onto the Google Play Store. Right now, it is only a beta version with several users. We plan to promote it to the production stage once most of the features in our future work section have been accomplished. Recently, we have become more familiar with releasing new versions of our application onto the play store after experiencing a few issues early on. 
 
 ![Microbio TD on Google Play Store](https://user-images.githubusercontent.com/23244484/49841655-5ea33780-fd86-11e8-9dfb-f138c50bc6a8.png)
-_Figure 4. Microbio TD in the Google Play Store_ 
+_Figure 4. Microbio TD on the Google Play Store_ 
 
 
 ### Potential for iOS, Mac, & PC
