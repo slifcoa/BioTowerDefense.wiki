@@ -40,6 +40,7 @@ One aspect of the gameplay that adheres closely to real-life is in the damage re
 #### Optimal Strategy
 ### Deployment
 #### Beta Version on Android
+Towards the end of the semester, we were able to publish our application onto the Google Play Store. Right now, it is only a beta version, with several users. With most of those users being our friends, family, and several high school students that attended project day. We’re becoming more familiar with managing our application on the play store and updating it is becoming more routine. 
 #### Potential for iOS & PC
 ### Areas Of Technical Growth
 #### Gary
