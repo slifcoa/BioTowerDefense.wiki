@@ -1,6 +1,9 @@
 # Gary's Development Log
 
-## Total Time: 94 hours
+## Total Time: 97 hours
+
+### 12/12/2018 (3 hours):
+Created final demo video from start to finish, involving many, many retakes.
 
 ### 11/26/2018 (4 hours):
 Finalized presentation (final tweaks, gameplay demo), poster, and did some touchups on the game (git troubles extended this time).
