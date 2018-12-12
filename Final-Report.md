@@ -37,7 +37,7 @@ The presence of Tuberculosis, which is unaffected by the first five antibiotics,
 ## Graphics
 ### Isometric View (Microsoft Paint 3D)
 Early on in the semester, we designed the game to look distinctly 2D. Towards the end of the second sprint, a couple of us had the bright idea to incorporate an isometric view to the game. This would give off the illusion that it is a 3D game. All of the sprites and images displayed are imported as 2D, but they are built in Microsoft Paint 3D as 3D objects. We feel much better about this design and it gives our game a unique look that you rarely see in tower defense games. 
-###Insert Microsoft Paint 3D screenshot here
+### Insert Microsoft Paint 3D screenshot here
 ## The Lab
 
 ## Deployment
