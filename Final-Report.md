@@ -36,8 +36,11 @@ The presence of Tuberculosis, which is unaffected by the first five antibiotics,
 
 ## Graphics
 ### Isometric View (Microsoft Paint 3D)
-Early on in the semester, we designed the game to look distinctly 2D. Towards the end of the second sprint, a couple of us had the bright idea to incorporate an isometric view to the game. This would give off the illusion that it is a 3D game. All of the sprites and images displayed are imported as 2D, but they are built in Microsoft Paint 3D as 3D objects. We feel much better about this design and it gives our game a unique look that you rarely see in tower defense games. 
-### Insert Microsoft Paint 3D screenshot here
+Early on in the semester, we designed the game to look distinctly 2D. Towards the end of the second sprint, a couple of us had the bright idea to incorporate an isometric view to the game. This would give off the illusion that it is a 3D game. All of the sprites and images displayed are imported as 2D, but they are built in Microsoft Paint 3D as 3D objects. We feel much better about this design and it gives our game a unique look that you rarely see in tower defense games.  
+
+![image](https://user-images.githubusercontent.com/22190742/49886978-20029100-fe09-11e8-851f-778417c2b33a.png)  
+_Figure 2. Editing Lung map in Paint 3D_
+
 ## The Lab
 The lab is an area in our game that is serves as an educational resource to the user. This is where users can go to learn much more about all of the included antibiotics and bacterium. Other educational aspects like the mutation mechanism are also included in this area. We understood that one of the pitfalls of this area is that most users won’t be motivated to go check it out. So we decided to incentivize it by making all of the resources in the lab locked initially. The only way to be able to view these resources is by unlocking each one in the game. This will promote users to view these items by seeing them as a reward instead of a lesson.
  
