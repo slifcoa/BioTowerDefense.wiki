@@ -41,6 +41,9 @@ One aspect of the gameplay that adheres closely to real-life is in the damage re
 ### Deployment
 #### Beta Version on Android
 Towards the end of the semester, we were able to publish our application onto the Google Play Store. Right now, it is only a beta version, with several users. With most of those users being our friends, family, and several high school students that attended project day. We’re becoming more familiar with managing our application on the play store and updating it is becoming more routine. 
+
+![Microbio TD on Google Play Store](<img width="1227" alt="screen shot 2018-12-11 at 8 32 09 pm" src="https://user-images.githubusercontent.com/23244484/49841409-8776fd00-fd85-11e8-850a-b1d587491fc8.png">)
+
 #### Potential for iOS & PC
 ### Areas Of Technical Growth
 #### Gary
