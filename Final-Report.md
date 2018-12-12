@@ -42,7 +42,7 @@ The presence of Tuberculosis, which is unaffected by the first five antibiotics,
 ### Optimal Strategy
 ## Deployment
 ### Beta Version on Android
-Towards the end of the semester, we were able to publish our application onto the Google Play Store. Right now, it is only a beta version, with several users. With most of those users being our friends, family, and several high school students that attended project day. We’re becoming more familiar with managing our application on the play store and updating it is becoming more routine. 
+Towards the end of the semester, we were able to publish our application onto the Google Play Store. Right now, it is only a beta version with several users. We plan to promote it to the production stage once most of the features in our future work section have been accomplished. Recently, we have become more familiar with releasing new versions of our application onto the play store after experiencing a few issues early on. 
 
 ![Microbio TD on Google Play Store](https://user-images.githubusercontent.com/23244484/49841655-5ea33780-fd86-11e8-9dfb-f138c50bc6a8.png)
 
