@@ -52,6 +52,14 @@ One of the biggest benefits of developing in Unity is that it provides the abili
 ### Gary
 
 ### Sean  
+I had prior experience with Unity, though as with anything, if you don’t use it, you lose it. Unity’s interface provides a learning curve no matter your background, though it is made much easier once you understand its component-based implementation. I had also made multiple semester length sized games before both for school and independently.  
+
+However, I did not actually complete any of these games, if completion is notated by a decently polished game that is accessible to the public. This project has provided a better idea of the sheer man hours required to make a well-rounded game that looks, sounds, and feels complete. In the past, I was much more interested in implementing game mechanics and was of the mind that if the mechanics are good enough, nobody will care what it looks like. While this may be true to an extent, to be able to compete with other games on the market, asset quality must surpass a certain qualitative barrier of entry. More than as as requirement, however, this project has re-framed game aesthetic as an art and a pleasure. Function needs form, and form needs function.  
+
+As a result of this project and the mine field that was using Unity with Git, I became much more comfortable with using Git safely and thus confidently.  
+
+New to me was the Agile methodology and ZenHub. All that I have read and was told about Agile it turned out to be true. Developing in sprints allows more accurate, short-term effort projection estimates that work towards a functional version of the product that can then be demoed and given feedback for. ZenHub was the perfect tool to then break the sprints down into tasks and review the time displacement of our work in the burndown charts. They were particularly helpful in breaking up a long-term project into shorter deadlines, requiring a certain amount of work be done at each deadline rather than the inevitable crunch of procrastination and Parkinson’s law. 
+
 
 ### Adam
 Prior to this semester, I had never developed in C#, nor did I have any experience using the Unity platform to develop games. The most relevant experience I had in game development was in the introduction level computer science courses, where I was tasked with designing a Minesweeper and Chess game using Java and the Swing components for the GUI. So initially, the learning curve in this aspect was going to be steep, but I was very interested to learn as much as I could about it. 
@@ -60,7 +68,7 @@ It was interesting to see how much Unity was capable of. Unity can handle most o
 
 Another area that I lacked experience in was the graphic design development that was necessary to have a comprehensible UI. Initially, I didn’t think that we were going to dive into this area as much as we did. It served as a little bonus to be able to design and polish some of the games UI features. 
 
-Using Git was another prominent facet of the development experience. However, this was an area where I’ve had a decent amount of experience. I was familiar with most of the GIt commands we used throughout this project. The only new technique that was introduced to me with this project was using the Scrum Methodology with Git & Zenhub. These tools were very easy to learn and were essential to developing the game in an organized manner. Learning all of these new tools was much easier and more enjoyable when discussing them with my teammates. 
+Using Git was another prominent facet of the development experience. However, this was an area where I’ve had a decent amount of experience. I was familiar with most of the Git commands we used throughout this project. The only new technique that was introduced to me with this project was using the Scrum Methodology with Git & Zenhub. These tools were very easy to learn and were essential to developing the game in an organized manner. Learning all of these new tools was much easier and more enjoyable when discussing them with my teammates. 
 
 ## Software Engineering Code of Ethics and Professional Practice
 As per [IEEE/CS-ACM Software Engineering Code of Ethics](https://www.computer.org/web/education/code-of-ethics)  
