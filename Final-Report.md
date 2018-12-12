@@ -39,12 +39,18 @@ The presence of Tuberculosis, which is unaffected by the first five antibiotics,
 Early on in the semester, we designed the game to look distinctly 2D. Towards the end of the second sprint, a couple of us had the bright idea to incorporate an isometric view to the game. This would give off the illusion that it is a 3D game. All of the sprites and images displayed are imported as 2D, but they are built in Microsoft Paint 3D as 3D objects. We feel much better about this design and it gives our game a unique look that you rarely see in tower defense games. 
 ### Insert Microsoft Paint 3D screenshot here
 ## The Lab
-The lab is an area in our game that is serves as an educational resource to the user. This is where users can go to learn much more about all of the included antibiotics and bacterium. Other educational aspects like the mutation mechanism are also included in this area. We understood that one of the pitfalls of this area is that most users won’t be motivated to go check it out. So we decided to incentivize it by making all of the resources in the lab locked initially. The only way to be able to view these resources is by unlocking each one in the game. This will promote users to view these items by seeing them as a reward instead of a lesson. 
+The lab is an area in our game that is serves as an educational resource to the user. This is where users can go to learn much more about all of the included antibiotics and bacterium. Other educational aspects like the mutation mechanism are also included in this area. We understood that one of the pitfalls of this area is that most users won’t be motivated to go check it out. So we decided to incentivize it by making all of the resources in the lab locked initially. The only way to be able to view these resources is by unlocking each one in the game. This will promote users to view these items by seeing them as a reward instead of a lesson.
+ 
+![The Lab](https://user-images.githubusercontent.com/23244484/49882310-5686de80-fdfe-11e8-94aa-6802ecca358b.png)
+_Figure 3. Displaying Pneumoniae Information in The Lab_ 
+
 ## Deployment
 ### Beta Version on Android
 Towards the end of the semester, we were able to publish our application onto the Google Play Store. Right now, it is only a beta version with several users. We plan to promote it to the production stage once most of the features in our future work section have been accomplished. Recently, we have become more familiar with releasing new versions of our application onto the play store after experiencing a few issues early on. 
 
 ![Microbio TD on Google Play Store](https://user-images.githubusercontent.com/23244484/49841655-5ea33780-fd86-11e8-9dfb-f138c50bc6a8.png)
+_Figure 4. Microbio TD in the Google Play Store_ 
+
 
 ### Potential for iOS, Mac, & PC
 One of the biggest benefits of developing in Unity is that it provides the ability to export a game to several platforms without modifying any of the code. Each Unity project has a built in asset file for Project Settings. These settings are used to store any of the platform specific build options needed for deployment. This makes it very easy for us as developers to switch between platforms. With this capability, we have the potential to deploy this game to iOS, Mac, & PC. 
