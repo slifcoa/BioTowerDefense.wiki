@@ -35,11 +35,9 @@ _Figure 1. Bacteria/Antibiotic damage relationships_
 The presence of Tuberculosis, which is unaffected by the first five antibiotics, presents the requirement of Rifampicin and Isoniazid which are usually used in conjunction in medical practice. Rifampicin and Isoniazid are not otherwise useless, however, and provide an out for the player in the event that a non-TB bacterium has mutated against all available defenses. While they cannot be mutated against by the first five bacteria, if the player relies on using them in substitution of managing the first five types correctly, their mutation chances will be needlessly high once Tuberculosis comes along.  
 
 ## Graphics
-### Original 2D View (Maybe Include This?) If at all, briefly. 
 ### Isometric View (Microsoft Paint 3D)
-## Educational Value // This is talked about throughout the report, maybe just have a section for The Lab by itself.
-### The Lab
-### Optimal Strategy
+## The Lab
+
 ## Deployment
 ### Beta Version on Android
 Towards the end of the semester, we were able to publish our application onto the Google Play Store. Right now, it is only a beta version with several users. We plan to promote it to the production stage once most of the features in our future work section have been accomplished. Recently, we have become more familiar with releasing new versions of our application onto the play store after experiencing a few issues early on. 
