@@ -27,7 +27,9 @@ Where to place a tower depends partially upon what type of tower it is. Each of 
 Towers have ammo and are unable to shoot once empty. This mechanic displaces the user’s commitment to placing a tower over time. Since each refill will increase mutation chances, a refill is analogous to taking another dose of the antibiotic. This creates a new opportunity for player error, and thus a new opportunity for success. A player can choose to refill a tower when it’s needed, and will suffer the consequences of refilling a tower when it’s not needed.  
 
 #### Bacteria/Antibiotic Relationships  
+One aspect of the gameplay that adheres closely to real-life is in the damage relationships between the four bacteria and seven antibiotics.  
 
+![table](https://user-images.githubusercontent.com/22190742/49840368-159cb480-fd81-11e8-99f1-1dad9910fc5a.PNG)
 
 #### Tower Types
 ### Graphics
