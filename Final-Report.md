@@ -46,6 +46,14 @@ One aspect of the gameplay that adheres closely to real-life is in the damage re
 #### Sean  
 
 #### Adam
+Prior to this semester, I had never developed in C#, nor did I have any experience using the Unity platform to develop games. The most relevant experience I had in game development was in the introduction level computer science courses, where I was tasked with designing a Minesweeper and Chess game using Java and the Swing components for the GUI. So initially, the learning curve in this aspect was going to be steep, but I was very interested to learn as much as I could about it. 
+
+It was interesting to see how much Unity was capable of. Unity can handle most of the physics involved when collisions between game objects occur and also handles the input controls by itself. On our end, in order to manipulate certain inputs, like when a user clicks on a tower, alls we had to do is override the OnMouseDown function that’s built in to Unity. 
+
+Another area that I lacked experience in was the graphic design development that was necessary to have a comprehensible UI. Initially, I didn’t think that we were going to dive into this aspect as much as we did. It served as a little bonus to be able to design and polish some of the game most aesthetically pleasing features. 
+
+Using Git was another prominent facet of the development experience. However, this was an area where I’ve had a decent amount of experience. I was somewhat familiar with most of the GIt commands we used throughout this project. The only new technique that was introduced to me with this project was using the Scrum Methodology with GIt & Zenhub. These tools were very easy to learn and were essential to developing the game in an organized manner. Learning all of these new tools was much easier and more enjoyable when discussing them with my teammates. 
+
 ## Software Engineering Code of Ethics and Professional Practice
 As per [IEEE/CS-ACM Software Engineering Code of Ethics](https://www.computer.org/web/education/code-of-ethics)  
   
