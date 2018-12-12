@@ -1,6 +1,15 @@
 # Adam's Development Log
 
-## Total time: 117.5 hours
+## Total time: 119.5 hours
+
+### 11/25/18 (8.0 hours):
+Dealt with git issues, worked on Wiki report, redesigned side menu tower, & added tower nick names. 
+
+### 11/24/18 (8.0 hours):
+Finished redesigning all designs in paint 3d. Takes awhile because I have to use my super old Windows PC and email designs over to mac to import into game.
+
+### 11/26/18 (2.0 hours):
+Prepped for presentation
 
 ### 11/25/18 (8.0 hours):
 Dealt with git issues, worked on Wiki report, redesigned side menu tower, & added tower nick names. 
