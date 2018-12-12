@@ -132,6 +132,8 @@ Slack was the primary communication tool that we used. It was very convenient fo
 Zenhub was another collaboration tool that allowed us to track and manage our progress. Creating accurate issues and setting up sprints early was essential to creating well-defined, segmentable goals of minimal overlap. Though our communication was regular enough  Looking back on the semester, our team delegated work efficiently and everyone put forth an impressive amount of effort into the project. Having teammates that show a mutual amount of enthusiasm into the project makes developing that much more exciting and definitely helped motivate all of us to make a great end product.
 
 ![](https://i.imgur.com/k84z49O.jpg)
+_Figure 5. The Dream Team_ 
+
 
 ## Conclusions
 By the end of the semester, we were able to accomplish designing a Tower Defense game that centers around the principles of Microbiology. At project day, it felt rewarding to hear so many people instantly recognize that this was a Tower Defense game. We were able to overcome the learning curve that new technologies such as C# and Unity presented and excel in the developmental aspect of the project. A game is either playable or it isn't, and even if it is, that does not guarantee it will be fun. This pressure to create a cohesive and entertaining experience meant that no feature could be left behind or glossed over. We have put a great deal of effort and care into the game and the responses we have received have help assure that this effort shines through in our results.
