@@ -1,5 +1,7 @@
 # Sean's Development Log  
-## Total Time: 158 hours
+## Total Time: 163 hours
+### 12/11/18 (5 hours):
+Composed and revised the Final Report. 
 ### 11/29/18 (3 hours):
 Bug fixing & UI tweaks.
 ### 11/25/18 (10 hours):
